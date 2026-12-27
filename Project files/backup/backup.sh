@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Sends the latest rules, scripts, code and voice folder to the private GitHub repo.
+# Sends the latest rules, scripts, code and voice folder to the GitHub repo, which is PUBLIC since 2026-12-26: anyone can read what is sent.
 # Usage: zsh "Project files/backup/backup.sh"
 set -e
 cd "${0:A:h}/../.."

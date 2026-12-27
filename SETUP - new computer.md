@@ -1,6 +1,6 @@
 # Setting up on a new computer (for Claude)
 
-This private repo holds the whole Painting Review process: rules, scripts, code and the two voices. The user gives you this link after losing the old Mac. Talk to them in simple Bengali. Ask before each download, and let the user do every login.
+This repo (public since 2026-12-26) holds the whole Painting Review process: rules, scripts, code and the two voices. The user gives you this link after losing the old Mac. Talk to them in simple Bengali. Ask before each download, and let the user do every login.
 
 Needs a Mac with Apple Silicon (M1 or newer): the voice tool uses MLX, and the code uses macOS fonts. 8 GB of RAM works.
 
