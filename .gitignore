@@ -1,0 +1,19 @@
+# GitHub backup: rules, scripts, code and the voice folder only. Everything is ignored unless allowed below.
+*
+!*/
+!.gitignore
+!*.md
+!*.py
+!*.sh
+!*.txt
+!*.json
+!*.tsv
+!/Project files/qwen-tts/**
+!/Project files/assets/brand/**
+# never
+.venv/
+node_modules/
+__pycache__/
+._*
+.DS_Store
+.env*

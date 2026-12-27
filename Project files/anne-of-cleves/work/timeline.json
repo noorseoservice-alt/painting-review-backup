@@ -1,0 +1,220 @@
+[
+ {
+  "id": "ch0",
+  "kind": "chapter",
+  "ch": 0,
+  "start": 0.0,
+  "dur": 43.96666666666667,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/0-cold-open.wav",
+  "voice_at": 0.5,
+  "est": false,
+  "f0": 0,
+  "n": 1319
+ },
+ {
+  "id": "title",
+  "kind": "title",
+  "start": 43.96666666666667,
+  "dur": 6.5,
+  "f0": 1319,
+  "n": 195
+ },
+ {
+  "id": "card1",
+  "kind": "card",
+  "ch": 1,
+  "start": 50.46666666666667,
+  "dur": 4.0,
+  "f0": 1514,
+  "n": 120
+ },
+ {
+  "id": "ch1",
+  "kind": "chapter",
+  "ch": 1,
+  "start": 54.46666666666667,
+  "dur": 57.93333333333333,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/1-widower-and-a-map.wav",
+  "voice_at": 54.96666666666667,
+  "est": false,
+  "f0": 1634,
+  "n": 1738
+ },
+ {
+  "id": "card2",
+  "kind": "card",
+  "ch": 2,
+  "start": 112.4,
+  "dur": 4.0,
+  "f0": 3372,
+  "n": 120
+ },
+ {
+  "id": "ch2",
+  "kind": "chapter",
+  "ch": 2,
+  "start": 116.4,
+  "dur": 91.13333333333334,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/2-painter-goes-to-duren.wav",
+  "voice_at": 116.9,
+  "est": false,
+  "f0": 3492,
+  "n": 2734
+ },
+ {
+  "id": "card3",
+  "kind": "card",
+  "ch": 3,
+  "start": 207.53333333333336,
+  "dur": 4.0,
+  "f0": 6226,
+  "n": 120
+ },
+ {
+  "id": "ch3",
+  "kind": "chapter",
+  "ch": 3,
+  "start": 211.53333333333336,
+  "dur": 57.63333333333333,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/3-reading-the-portrait.wav",
+  "voice_at": 212.03333333333336,
+  "est": false,
+  "f0": 6346,
+  "n": 1729
+ },
+ {
+  "id": "card4",
+  "kind": "card",
+  "ch": 4,
+  "start": 269.1666666666667,
+  "dur": 4.0,
+  "f0": 8075,
+  "n": 120
+ },
+ {
+  "id": "ch4",
+  "kind": "chapter",
+  "ch": 4,
+  "start": 273.1666666666667,
+  "dur": 83.4,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/4-rochester.wav",
+  "voice_at": 273.6666666666667,
+  "est": false,
+  "f0": 8195,
+  "n": 2502
+ },
+ {
+  "id": "card5",
+  "kind": "card",
+  "ch": 5,
+  "start": 356.5666666666667,
+  "dur": 4.0,
+  "f0": 10697,
+  "n": 120
+ },
+ {
+  "id": "ch5",
+  "kind": "chapter",
+  "ch": 5,
+  "start": 360.5666666666667,
+  "dur": 128.43333333333334,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/5-who-tricked-whom.wav",
+  "voice_at": 361.0666666666667,
+  "est": false,
+  "f0": 10817,
+  "n": 3853
+ },
+ {
+  "id": "card6",
+  "kind": "card",
+  "ch": 6,
+  "start": 489.00000000000006,
+  "dur": 4.0,
+  "f0": 14670,
+  "n": 120
+ },
+ {
+  "id": "ch6",
+  "kind": "chapter",
+  "ch": 6,
+  "start": 493.00000000000006,
+  "dur": 57.9,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/6-the-unraveling.wav",
+  "voice_at": 493.50000000000006,
+  "est": false,
+  "f0": 14790,
+  "n": 1737
+ },
+ {
+  "id": "card7",
+  "kind": "card",
+  "ch": 7,
+  "start": 550.9000000000001,
+  "dur": 4.0,
+  "f0": 16527,
+  "n": 120
+ },
+ {
+  "id": "ch7",
+  "kind": "chapter",
+  "ch": 7,
+  "start": 554.9000000000001,
+  "dur": 84.5,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/7-the-painting-itself.wav",
+  "voice_at": 555.4000000000001,
+  "est": false,
+  "f0": 16647,
+  "n": 2535
+ },
+ {
+  "id": "card8",
+  "kind": "card",
+  "ch": 8,
+  "start": 639.4000000000001,
+  "dur": 4.0,
+  "f0": 19182,
+  "n": 120
+ },
+ {
+  "id": "ch8",
+  "kind": "chapter",
+  "ch": 8,
+  "start": 643.4000000000001,
+  "dur": 32.266666666666666,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/8-wife-who-walked-away.wav",
+  "voice_at": 643.9000000000001,
+  "est": false,
+  "f0": 19302,
+  "n": 968
+ },
+ {
+  "id": "card9",
+  "kind": "card",
+  "ch": 9,
+  "start": 675.6666666666667,
+  "dur": 4.0,
+  "f0": 20270,
+  "n": 120
+ },
+ {
+  "id": "ch9",
+  "kind": "chapter",
+  "ch": 9,
+  "start": 679.6666666666667,
+  "dur": 38.8,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/anne-of-cleves/voiceover/audio/9-ending.wav",
+  "voice_at": 680.1666666666667,
+  "est": false,
+  "f0": 20390,
+  "n": 1164
+ },
+ {
+  "id": "end",
+  "kind": "end",
+  "start": 718.4666666666667,
+  "dur": 20.0,
+  "ch7": 38.8,
+  "f0": 21554,
+  "n": 600
+ }
+]

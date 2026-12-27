@@ -1,0 +1,262 @@
+[
+ {
+  "id": "ch0",
+  "kind": "chapter",
+  "ch": 0,
+  "start": 0.0,
+  "dur": 49.0,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/00.wav",
+  "voice_at": 0.5,
+  "est": false,
+  "f0": 0,
+  "n": 1470
+ },
+ {
+  "id": "title",
+  "kind": "title",
+  "start": 49.0,
+  "dur": 6.5,
+  "f0": 1470,
+  "n": 195
+ },
+ {
+  "id": "card1",
+  "kind": "card",
+  "ch": 1,
+  "start": 55.5,
+  "dur": 4.0,
+  "f0": 1665,
+  "n": 120
+ },
+ {
+  "id": "ch1",
+  "kind": "chapter",
+  "ch": 1,
+  "start": 59.5,
+  "dur": 129.86666666666667,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/01.wav",
+  "voice_at": 60.0,
+  "est": false,
+  "f0": 1785,
+  "n": 3896
+ },
+ {
+  "id": "card2",
+  "kind": "card",
+  "ch": 2,
+  "start": 189.36666666666667,
+  "dur": 4.0,
+  "f0": 5681,
+  "n": 120
+ },
+ {
+  "id": "ch2",
+  "kind": "chapter",
+  "ch": 2,
+  "start": 193.36666666666667,
+  "dur": 45.0,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/02.wav",
+  "voice_at": 193.86666666666667,
+  "est": false,
+  "f0": 5801,
+  "n": 1350
+ },
+ {
+  "id": "card3",
+  "kind": "card",
+  "ch": 3,
+  "start": 238.36666666666667,
+  "dur": 4.0,
+  "f0": 7151,
+  "n": 120
+ },
+ {
+  "id": "ch3",
+  "kind": "chapter",
+  "ch": 3,
+  "start": 242.36666666666667,
+  "dur": 104.76666666666667,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/03.wav",
+  "voice_at": 242.86666666666667,
+  "est": false,
+  "f0": 7271,
+  "n": 3143
+ },
+ {
+  "id": "card4",
+  "kind": "card",
+  "ch": 4,
+  "start": 347.1333333333333,
+  "dur": 4.0,
+  "f0": 10414,
+  "n": 120
+ },
+ {
+  "id": "ch4",
+  "kind": "chapter",
+  "ch": 4,
+  "start": 351.1333333333333,
+  "dur": 89.0,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/04.wav",
+  "voice_at": 351.6333333333333,
+  "est": false,
+  "f0": 10534,
+  "n": 2670
+ },
+ {
+  "id": "card5",
+  "kind": "card",
+  "ch": 5,
+  "start": 440.1333333333333,
+  "dur": 4.0,
+  "f0": 13204,
+  "n": 120
+ },
+ {
+  "id": "ch5",
+  "kind": "chapter",
+  "ch": 5,
+  "start": 444.1333333333333,
+  "dur": 107.6,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/05.wav",
+  "voice_at": 444.6333333333333,
+  "est": false,
+  "f0": 13324,
+  "n": 3228
+ },
+ {
+  "id": "card6",
+  "kind": "card",
+  "ch": 6,
+  "start": 551.7333333333333,
+  "dur": 4.0,
+  "f0": 16552,
+  "n": 120
+ },
+ {
+  "id": "ch6",
+  "kind": "chapter",
+  "ch": 6,
+  "start": 555.7333333333333,
+  "dur": 116.3,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/06.wav",
+  "voice_at": 556.2333333333333,
+  "est": false,
+  "f0": 16672,
+  "n": 3489
+ },
+ {
+  "id": "card7",
+  "kind": "card",
+  "ch": 7,
+  "start": 672.0333333333333,
+  "dur": 4.0,
+  "f0": 20161,
+  "n": 120
+ },
+ {
+  "id": "ch7",
+  "kind": "chapter",
+  "ch": 7,
+  "start": 676.0333333333333,
+  "dur": 83.43333333333334,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/07.wav",
+  "voice_at": 676.5333333333333,
+  "est": false,
+  "f0": 20281,
+  "n": 2503
+ },
+ {
+  "id": "card8",
+  "kind": "card",
+  "ch": 8,
+  "start": 759.4666666666667,
+  "dur": 4.0,
+  "f0": 22784,
+  "n": 120
+ },
+ {
+  "id": "ch8",
+  "kind": "chapter",
+  "ch": 8,
+  "start": 763.4666666666667,
+  "dur": 94.86666666666666,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/08.wav",
+  "voice_at": 763.9666666666667,
+  "est": false,
+  "f0": 22904,
+  "n": 2846
+ },
+ {
+  "id": "card9",
+  "kind": "card",
+  "ch": 9,
+  "start": 858.3333333333334,
+  "dur": 4.0,
+  "f0": 25750,
+  "n": 120
+ },
+ {
+  "id": "ch9",
+  "kind": "chapter",
+  "ch": 9,
+  "start": 862.3333333333334,
+  "dur": 169.53333333333333,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/09.wav",
+  "voice_at": 862.8333333333334,
+  "est": false,
+  "f0": 25870,
+  "n": 5086
+ },
+ {
+  "id": "card10",
+  "kind": "card",
+  "ch": 10,
+  "start": 1031.8666666666668,
+  "dur": 4.0,
+  "f0": 30956,
+  "n": 120
+ },
+ {
+  "id": "ch10",
+  "kind": "chapter",
+  "ch": 10,
+  "start": 1035.8666666666668,
+  "dur": 97.8,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/10.wav",
+  "voice_at": 1036.3666666666668,
+  "est": false,
+  "f0": 31076,
+  "n": 2934
+ },
+ {
+  "id": "card11",
+  "kind": "card",
+  "ch": 11,
+  "start": 1133.6666666666667,
+  "dur": 4.0,
+  "f0": 34010,
+  "n": 120
+ },
+ {
+  "id": "ch11",
+  "kind": "chapter",
+  "ch": 11,
+  "start": 1137.6666666666667,
+  "dur": 56.4,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/princes-in-the-tower/voiceover/audio/11.wav",
+  "voice_at": 1138.1666666666667,
+  "est": false,
+  "f0": 34130,
+  "n": 1692
+ },
+ {
+  "id": "end",
+  "kind": "end",
+  "start": 1194.0666666666668,
+  "dur": 20.0,
+  "ch7": 56.4,
+  "f0": 35822,
+  "n": 600
+ }
+]

@@ -1,0 +1,475 @@
+
+== 0:00.00  ch0  (44.0s)  music -> False Vacuum Decay
+0:00.00  SHOT  paint
+0:00.50    cue S0.1: (paragraph start)
+0:00.50    VOICE S0.1 starts
+0:05.46    voice S0.1 ends
+0:06.26    cue S0.2: (paragraph start)
+0:06.26    VOICE S0.2 starts
+0:06.60    cue S0.2: so flattering
+0:11.42    cue S0.2: he had never met
+0:12.66    voice S0.2 ends
+0:13.40    cue S0.3: (paragraph start)
+0:13.40    VOICE S0.3 starts
+0:13.60    cue S0.3: Anne of Cleves
+0:15.88    cue S0.3: within days
+0:18.20    voice S0.3 ends
+0:18.48  SHOT  paint
+0:18.78    cue S0.4: (paragraph start)
+0:18.78    VOICE S0.4 starts
+0:22.74    voice S0.4 ends
+0:23.14  SHOT  paint
+0:23.44    cue S0.5: (paragraph start)
+0:23.44    VOICE S0.5 starts
+0:26.46    cue S0.5: very different
+0:27.48  SHOT  paint
+0:27.78    cue S0.6: (paragraph start)
+0:27.78    voice S0.5 ends
+0:27.78    VOICE S0.6 starts
+0:33.88    cue S0.6: What if
+0:38.32    voice S0.6 ends
+0:38.64  SHOT  paint
+0:38.94    cue S0.7: (paragraph start)
+0:38.94    VOICE S0.7 starts
+0:42.66    voice S0.7 ends
+
+== 0:43.97  title  (6.5s)
+
+== 0:50.47  card1  (4.0s)  music -> Frame-Dragging
+
+== 0:54.47  ch1  (57.9s)
+0:54.47  SHOT  img
+0:54.97    cue S1.1: (paragraph start)
+0:54.97    VOICE S1.1 starts
+1:00.43    cue S1.1: died in October
+1:04.73    cue S1.1: the son he had wanted
+1:07.01    voice S1.1 ends
+1:07.17  SHOT  img
+1:07.47    cue S1.2: (paragraph start)
+1:07.47    VOICE S1.2 starts
+1:11.49    cue S1.2: He needed an ally
+1:12.63    voice S1.2 ends
+1:12.83  SHOT  dia
+1:13.13    cue S1.3: (paragraph start)
+1:13.13    VOICE S1.3 starts
+1:15.77    cue S1.3: Henry had broken
+1:17.55    cue S1.3: he feared
+1:20.47    cue S1.3: might join forces
+1:22.17  SHOT  img
+1:22.47    cue S1.4: (paragraph start)
+1:22.47    voice S1.3 ends
+1:22.47    VOICE S1.4 starts
+1:25.85    cue S1.4: looked to the German
+1:27.45    cue S1.4: And one family
+1:35.17    cue S1.4: somewhere between
+1:37.59    voice S1.4 ends
+1:38.15  SHOT  dia
+1:38.45    cue S1.5: (paragraph start)
+1:38.45    VOICE S1.5 starts
+1:40.11    cue S1.5: two unmarried sisters
+1:43.95    cue S1.5: Cromwell pushed
+1:45.53  SHOT  paint
+1:45.83    cue S1.6: (paragraph start)
+1:45.83    voice S1.5 ends
+1:45.83    VOICE S1.6 starts
+1:48.45    cue S1.6: There were no photographs
+1:49.97    cue S1.6: There was only a painter
+1:51.03    voice S1.6 ends
+
+== 1:52.40  card2  (4.0s)  music -> EBB
+
+== 1:56.40  ch2  (91.1s)
+1:56.40  SHOT  img
+1:56.90    cue S2.1: (paragraph start)
+1:56.90    VOICE S2.1 starts
+1:59.00  SHOT  img
+1:59.30    cue S2.1: The Ambassadors
+2:02.22    voice S2.1 ends
+2:02.60  SHOT  paint
+2:02.90    cue S2.2: (paragraph start)
+2:02.90    cue S2.2: By now he worked
+2:02.90    VOICE S2.2 starts
+2:08.22    cue S2.2: He asked for a portrait
+2:10.12    cue S2.2: did not fully trust
+2:12.24    cue S2.2: Arthur Chamberlain
+2:17.98    cue S2.2: feared that pictures
+2:20.40    cue S2.2: So he sent his own
+2:23.42  SHOT  dia
+2:23.72    cue S2.3: (paragraph start)
+2:23.72    voice S2.2 ends
+2:23.72    VOICE S2.3 starts
+2:26.86    cue S2.3: Holbein went to
+2:28.94    cue S2.3: to paint Anne
+2:34.92    cue S2.3: wrote to the king
+2:37.56  SHOT  paint
+2:37.86    cue S2.3: Your Grace
+2:43.40    voice S2.3 ends
+2:43.86  SHOT  paint
+2:44.16    cue S2.4: (paragraph start)
+2:44.16    VOICE S2.4 starts
+2:45.74    cue S2.4: lively" meant
+2:47.36    cue S2.4: Wotton also described
+2:53.54    cue S2.4: spent her time
+2:53.54    cue S2.4: spent her time
+2:55.92    cue S2.4: She knew no French
+3:03.42    voice S2.4 ends
+3:03.82  SHOT  paint
+3:04.12    cue S2.5: (paragraph start)
+3:04.12    VOICE S2.5 starts
+3:04.92    cue S2.5: one more thing
+3:09.42    cue S2.5: head-dresses
+3:14.64    cue S2.5: remarkably cautious
+3:16.38    voice S2.5 ends
+3:17.04  SHOT  paint
+3:17.34    cue S2.6: (paragraph start)
+3:17.34    VOICE S2.6 starts
+3:20.28    cue S2.6: He did not promise
+3:22.32    cue S2.6: On the fourth of October
+3:26.28    voice S2.6 ends
+
+== 3:27.53  card3  (4.0s)  music -> AETHER
+
+== 3:31.53  ch3  (57.6s)
+3:31.53  SHOT  img
+3:32.03    cue S3.1: (paragraph start)
+3:32.03    VOICE S3.1 starts
+3:35.81    cue S3.1: Anne stands facing
+3:38.09  SHOT  paint
+3:38.39    cue S3.1: in a red velvet gown
+3:43.27    cue S3.1: a little less than
+3:45.19    cue S3.1: set against a flat
+3:49.39    voice S3.1 ends
+3:49.45  SHOT  paint
+3:49.75    cue S3.2: (paragraph start)
+3:49.75    VOICE S3.2 starts
+3:51.49    cue S3.2: solemn expression
+3:55.43    cue S3.2: stony-faced
+3:57.09    cue S3.2: that restraint alone
+4:00.55  SHOT  paint
+4:00.85    cue S3.3: (paragraph start)
+4:00.85    voice S3.2 ends
+4:00.85    VOICE S3.3 starts
+4:05.99    cue S3.3: On her headband
+4:09.19    cue S3.3: a motto the Louvre
+4:14.15    cue S3.3: a small brooch
+4:16.89    voice S3.3 ends
+4:17.23  SHOT  paint
+4:17.53    cue S3.4: (paragraph start)
+4:17.53    VOICE S3.4 starts
+4:21.73    voice S3.4 ends
+4:21.99  SHOT  paint
+4:22.29    cue S3.5: (paragraph start)
+4:22.29    VOICE S3.5 starts
+4:24.93    cue S3.5: It shows a face
+4:26.57    cue S3.5: it announces a wedding
+4:27.77    voice S3.5 ends
+
+== 4:29.17  card4  (4.0s)  music -> LEVEL
+
+== 4:33.17  ch4  (83.4s)
+4:33.17  SHOT  dia
+4:33.67    cue S4.1: (paragraph start)
+4:33.67    VOICE S4.1 starts
+4:34.45    cue S4.1: crossed the sea
+4:38.05    cue S4.1: a court and a language
+4:40.51    voice S4.1 ends
+4:41.19    cue S4.2: (paragraph start)
+4:41.19    VOICE S4.2 starts
+4:42.71    cue S4.2: On New Year's Day
+4:47.39    voice S4.2 ends
+4:47.53  SHOT  paint
+4:47.83    cue S4.3: (paragraph start)
+4:47.83    VOICE S4.3 starts
+4:49.79    cue S4.3: who lived through it
+4:53.81    cue S4.3: came in disguise
+4:55.83    cue S4.3: marbled cloaks
+4:58.19    cue S4.3: Anne was at a window
+4:59.99    cue S4.3: a bull-baiting
+5:01.43    voice S4.3 ends
+5:01.93  SHOT  paint
+5:02.23    cue S4.4: (paragraph start)
+5:02.23    VOICE S4.4 starts
+5:02.47    cue S4.4: embraced her
+5:04.63    cue S4.4: showed her a New Year
+5:07.85    cue S4.4: abashed
+5:10.51    cue S4.4: She thanked him
+5:14.79    cue S4.4: put on a coat
+5:18.11    voice S4.4 ends
+5:18.49  SHOT  paint
+5:18.79    cue S4.5: (paragraph start)
+5:18.79    VOICE S4.5 starts
+5:24.87    cue S4.5: talked together
+5:26.33  SHOT  img
+5:26.63    cue S4.6: (paragraph start)
+5:26.63    voice S4.5 ends
+5:26.63    VOICE S4.6 starts
+5:31.11    cue S4.6: Witnesses at the divorce
+5:34.53    cue S4.6: He told Cromwell
+5:42.01    voice S4.6 ends
+5:42.43  SHOT  paint
+5:42.73    cue S4.7: (paragraph start)
+5:42.73    VOICE S4.7 starts
+5:44.45    voice S4.7 ends
+5:44.81  SHOT  dia
+5:45.11    cue S4.8: (paragraph start)
+5:45.11    cue S4.8: On the sixth of January
+5:45.11    VOICE S4.8 starts
+5:48.19  SHOT  img
+5:48.49    cue S4.8: Archbishop Cranmer
+5:50.51  SHOT  paint
+5:50.81    cue S4.8: The words engraved
+5:55.33    voice S4.8 ends
+
+== 5:56.57  card5  (4.0s)  music -> Rapid Unscheduled Disassembly
+
+== 6:00.57  ch5  (128.4s)
+6:00.57  SHOT  paint
+6:01.07    cue S5.1: (paragraph start)
+6:01.07    VOICE S5.1 starts
+6:05.23    cue S5.1: Start with
+6:05.23    cue S5.1: Start with
+6:07.51    voice S5.1 ends
+6:07.93  SHOT  img
+6:08.23    cue S5.2: (paragraph start)
+6:08.23    cue S5.2: To Admiral Russell
+6:08.23    VOICE S5.2 starts
+6:13.27    cue S5.2: and am ashamed
+6:16.55    cue S5.2: and I like her not
+6:16.55    cue S5.2: and I like her not
+6:18.35    cue S5.2: To Sir Anthony
+6:23.29    cue S5.2: And to Cromwell
+6:26.39  SHOT  paint
+6:26.69    cue S5.3: (paragraph start)
+6:26.69    voice S5.2 ends
+6:26.69    VOICE S5.3 starts
+6:29.47    cue S5.3: Men. Reports
+6:30.21    cue S5.3: Reports
+6:31.65    cue S5.3: Chamberlain, who read
+6:34.17    cue S5.3: says Henry complained
+6:34.17    cue S5.3: says Henry complained
+6:38.79    cue S5.3: made no mention
+6:40.33  SHOT  paint
+6:40.63    cue S5.4: (paragraph start)
+6:40.63    voice S5.3 ends
+6:40.63    VOICE S5.4 starts
+6:41.73    cue S5.4: He went on being paid
+6:41.73    cue S5.4: He went on being paid
+6:43.53    cue S5.4: Chamberlain concludes
+6:43.53    cue S5.4: Chamberlain concludes
+6:46.43    voice S5.4 ends
+6:47.11  SHOT  paint
+6:47.41    cue S5.5: (paragraph start)
+6:47.41    VOICE S5.5 starts
+6:51.83    cue S5.5: Admiral Russell said
+6:53.23    cue S5.5: not fair
+6:57.97    cue S5.5: Charles de Marillac
+7:00.77    cue S5.5: of middling beauty
+7:05.83    cue S5.5: Historians disagree
+7:12.43    voice S5.5 ends
+7:12.89  SHOT  paint
+7:13.19    cue S5.6: (paragraph start)
+7:13.19    VOICE S5.6 starts
+7:14.31    cue S5.6: does not establish
+7:19.53    cue S5.6: So where did
+7:19.53    cue S5.6: So where did
+7:22.21  SHOT  dia
+7:22.51    cue S5.7: (paragraph start)
+7:22.51    voice S5.6 ends
+7:22.51    VOICE S5.7 starts
+7:26.27    cue S5.7: Bishop Gilbert Burnet
+7:29.83    cue S5.7: published in sixteen
+7:33.23  SHOT  paint
+7:33.83    cue S5.7: common compliment
+7:37.89    cue S5.7: The king, Burnet
+7:37.89    cue S5.7: The king, Burnet
+7:42.99    cue S5.7: Flanders mare
+7:42.99    cue S5.7: Flanders mare
+7:43.69  SHOT  paint
+7:43.99    cue S5.8: (paragraph start)
+7:43.99    voice S5.7 ends
+7:43.99    VOICE S5.8 starts
+7:46.03    cue S5.8: Horace Walpole
+7:49.15    cue S5.8: But the nickname
+7:53.63    voice S5.8 ends
+7:54.11  SHOT  img
+7:54.41    cue S5.9: (paragraph start)
+7:54.41    VOICE S5.9 starts
+7:59.29    voice S5.9 ends
+7:59.45  SHOT  paint
+7:59.75    cue S5.10: (paragraph start)
+7:59.75    VOICE S5.10 starts
+8:04.95    cue S5.10: Was the portrait
+8:04.95    cue S5.10: Was the portrait
+8:07.83    voice S5.10 ends
+
+== 8:09.00  card6  (4.0s)  music -> Laniakea
+
+== 8:13.00  ch6  (57.9s)
+8:13.00  SHOT  paint
+8:13.50    cue S6.1: (paragraph start)
+8:13.50    VOICE S6.1 starts
+8:14.76    voice S6.1 ends
+8:15.28  SHOT  dia
+8:15.58    cue S6.2: (paragraph start)
+8:15.58    VOICE S6.2 starts
+8:18.62    cue S6.2: was fading
+8:24.78    cue S6.2: looked less useful
+8:25.86    voice S6.2 ends
+8:26.16  SHOT  paint
+8:26.46    cue S6.3: (paragraph start)
+8:26.46    VOICE S6.3 starts
+8:27.28    cue S6.3: only six months
+8:29.56    cue S6.3: Anne's response
+8:34.42    voice S6.3 ends
+8:34.90  SHOT  dia
+8:35.20    cue S6.4: (paragraph start)
+8:35.20    cue S6.4: In June
+8:35.20    VOICE S6.4 starts
+8:38.28    cue S6.4: In July
+8:43.58    cue S6.4: never consummated
+8:45.74    cue S6.4: earlier betrothal
+8:48.22    voice S6.4 ends
+8:48.62  SHOT  paint
+8:48.92    cue S6.5: (paragraph start)
+8:48.92    VOICE S6.5 starts
+8:53.36    cue S6.5: including Hever
+8:57.04    voice S6.5 ends
+8:57.50  SHOT  dia
+8:57.80    cue S6.6: (paragraph start)
+8:57.80    VOICE S6.6 starts
+8:59.80    cue S6.6: arrested in June
+9:01.22    cue S6.6: beheaded
+9:04.78    cue S6.6: Some historians say
+9:04.78    cue S6.6: Some historians say
+9:09.72    voice S6.6 ends
+
+== 9:10.90  card7  (4.0s)  music -> Red Shift
+
+== 9:14.90  ch7  (84.5s)
+9:14.90  SHOT  paint
+9:15.40    cue S7.1: (paragraph start)
+9:15.40    VOICE S7.1 starts
+9:18.64    voice S7.1 ends
+9:19.22  SHOT  dia
+9:19.52    cue S7.2: (paragraph start)
+9:19.52    cue S7.2: Oil paint on vellum
+9:19.52    VOICE S7.2 starts
+9:20.88    cue S7.2: a fine animal skin
+9:22.12    cue S7.2: glued to canvas
+9:24.32    cue S7.2: Vellum is light
+9:26.42    cue S7.2: so it was long assumed
+9:31.58    cue S7.2: Even Chamberlain
+9:33.94    voice S7.2 ends
+9:34.08  SHOT  dia
+9:34.38    cue S7.3: (paragraph start)
+9:34.38    VOICE S7.3 starts
+9:34.52    cue S7.3: the Louvre says
+9:36.28    cue S7.3: painted from a sketch
+9:40.04    voice S7.3 ends
+9:40.50  SHOT  paint
+9:40.80    cue S7.4: (paragraph start)
+9:40.80    VOICE S7.4 starts
+9:42.68    cue S7.4: decided to restore
+9:44.78    cue S7.4: The old varnish
+9:51.58    cue S7.4: cleaned it
+9:52.56    cue S7.4: the colors came back
+9:53.70    voice S7.4 ends
+9:53.98  SHOT  dia
+9:54.28    cue S7.5: (paragraph start)
+9:54.28    VOICE S7.5 starts
+9:54.94    cue S7.5: revealed details
+10:01.92    cue S7.5: In June twenty
+10:06.48  SHOT  paint
+10:06.78    cue S7.5: an engagement portrait
+10:09.74    cue S7.5: a marriage portrait
+10:11.88    voice S7.5 ends
+10:12.48  SHOT  paint
+10:12.78    cue S7.6: (paragraph start)
+10:12.78    VOICE S7.6 starts
+10:14.16    cue S7.6: leaves that question open
+10:20.62    cue S7.6: Earl of Arundel
+10:22.50    cue S7.6: Louis the Fourteenth
+10:23.76  SHOT  paint
+10:24.06    cue S7.7: (paragraph start)
+10:24.06    voice S7.6 ends
+10:24.06    VOICE S7.7 starts
+10:29.06    voice S7.7 ends
+10:29.50  SHOT  paint
+10:29.80    cue S7.8: (paragraph start)
+10:29.80    cue S7.8: A sketch, or another
+10:29.80    VOICE S7.8 starts
+10:37.50    cue S7.8: nobody knows
+10:38.08    voice S7.8 ends
+
+== 10:39.40  card8  (4.0s)  music -> EBB
+
+== 10:43.40  ch8  (32.3s)
+10:43.40  SHOT  dia
+10:43.90    cue S8.1: (paragraph start)
+10:43.90    VOICE S8.1 starts
+10:48.88    cue S8.1: lived to see
+10:48.88    cue S8.1: lived to see
+10:52.24    voice S8.1 ends
+10:53.10    cue S8.2: (paragraph start)
+10:53.10    cue S8.2: She outlived Henry
+10:53.10    VOICE S8.2 starts
+10:57.00    cue S8.2: She died in July
+11:02.24  SHOT  paint
+11:02.54    cue S8.3: (paragraph start)
+11:02.54    voice S8.2 ends
+11:02.54    VOICE S8.3 starts
+11:08.12    voice S8.3 ends
+11:09.38  SHOT  paint
+11:09.68    cue S8.4: (paragraph start)
+11:09.68    VOICE S8.4 starts
+11:14.40    voice S8.4 ends
+
+== 11:15.67  card9  (4.0s)  music -> False Vacuum Decay
+
+== 11:19.67  ch9  (38.8s)
+11:19.67  SHOT  paint
+11:20.17    cue S9.1: (paragraph start)
+11:20.17    VOICE S9.1 starts
+11:25.21    voice S9.1 ends
+11:25.83  SHOT  paint
+11:26.13    cue S9.2: (paragraph start)
+11:26.13    VOICE S9.2 starts
+11:29.85    cue S9.2: And we cannot
+11:29.85    cue S9.2: And we cannot
+11:33.63    voice S9.2 ends
+11:33.95  SHOT  paint
+11:34.25    cue S9.3: (paragraph start)
+11:34.25    VOICE S9.3 starts
+11:37.69    cue S9.4: (paragraph start)
+11:37.69    voice S9.3 ends
+11:37.69    VOICE S9.4 starts
+11:40.53    voice S9.4 ends
+11:41.77  SHOT  paint
+11:42.07    cue S9.5: (paragraph start)
+11:42.07    VOICE S9.5 starts
+11:43.99    cue S9.5: Not as the woman
+11:43.99    cue S9.5: Not as the woman
+11:43.99    cue S9.5: Not as the woman
+11:47.05    cue S9.5: but as a woman
+11:47.05    cue S9.5: but as a woman
+11:50.63  SHOT  paint
+11:50.83    voice S9.5 ends
+11:50.93    cue S9.6: (paragraph start)
+11:50.93    VOICE S9.6 starts
+11:56.47    cue S9.6: Tell us
+11:56.47    cue S9.6: Tell us
+11:57.93    voice S9.6 ends
+11:58.73    cue S9.7: (paragraph start)
+11:58.73    VOICE S9.7 starts
+12:01.35    voice S9.7 ends
+12:02.11    cue S9.8: (paragraph start)
+12:02.11    VOICE S9.8 starts
+12:06.39    voice S9.8 ends
+
+== 11:58.47  end  (20.0s)
+
+TOTAL 12:18.47
+
+WARNINGS
+ch9 cue S9.7 'None' outside the segment (39.1s)
+ch9 cue S9.8 'None' outside the segment (42.4s)

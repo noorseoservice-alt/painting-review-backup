@@ -1,0 +1,2872 @@
+[
+ {
+  "id": "ch00",
+  "kind": "chapter",
+  "ch": "00",
+  "start": 0.0,
+  "dur": 58.61,
+  "voice_at": 1.0,
+  "voice": "/Users/noor/Library/Application Support/Claude/scratch-workspaces/de4eafd7-e6df-49d4-adc4-653343fcd29b/c5d04477-44b0-4e3b-a068-7c4e8923302f/scratch-2026-11-29-71032d/skating-minister/voiceover/audio/00-cold-open.mp3",
+  "shots": [
+   {
+    "src": "S0.1/cam",
+    "start": 0.0,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.6785714285714286,
+      0.4507457793804294,
+      0.2976190476190476
+     ],
+     "b": [
+      0.6349206349206349,
+      0.47533191280118015,
+      0.5158730158730159
+     ],
+     "o": []
+    },
+    "fx": [
+     [
+      0.2,
+      "wind"
+     ],
+     [
+      0.9,
+      "glide"
+     ]
+    ],
+    "end": 4.96390243902439
+   },
+   {
+    "src": "S0.1/cam",
+    "start": 4.96390243902439,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.376984126984127,
+      0.6392394689395181,
+      0.5753968253968254
+     ],
+     "b": [
+      0.25793650793650796,
+      0.655630224553352,
+      0.47619047619047616
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 7.1680975609756095
+   },
+   {
+    "src": "S0.1/cam",
+    "start": 7.1680975609756095,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.24801587301587302
+     ],
+     "b": [
+      0.7182539682539683,
+      0.30322897885592526,
+      0.1884920634920635
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 11.982
+   },
+   {
+    "src": "S0.3/fit",
+    "start": 11.982,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [],
+     "cx": 0.5
+    },
+    "fx": [],
+    "end": 15.441301652892562
+   },
+   {
+    "src": "S0.3/fit",
+    "start": 15.441301652892562,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [
+      [
+       "note",
+       0.3,
+       "Printed everywhere",
+       "Posters, stamps, Christmas cards",
+       "right"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.3,
+      "paper"
+     ]
+    ],
+    "end": 18.959235537190082
+   },
+   {
+    "src": "S0.3/cam",
+    "start": 18.959235537190082,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.45634920634920634,
+      0.5408949352565153,
+      0.873015873015873
+     ],
+     "o": [
+      [
+       "spot",
+       0.4,
+       [
+        [
+         2300,
+         3400,
+         1500,
+         2300
+        ]
+       ],
+       0.7
+      ],
+      [
+       "note",
+       0.9,
+       "No record",
+       "For more than 100 years",
+       "left"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 26.771
+   },
+   {
+    "src": "S0.4/date",
+    "start": 26.771,
+    "sh": {
+     "k": "date",
+     "year": "1949",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "Bought by the National Gallery of Scotland"
+    },
+    "fx": [],
+    "end": 30.71399661016949
+   },
+   {
+    "src": "S0.4/date",
+    "start": 30.71399661016949,
+    "sh": {
+     "k": "date",
+     "year": "\u00a3525",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "What the gallery paid"
+    },
+    "fx": [],
+    "end": 33.40240338983051
+   },
+   {
+    "src": "S0.4/date",
+    "start": 33.40240338983051,
+    "sh": {
+     "k": "date",
+     "year": "2005",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "A senior curator in Edinburgh"
+    },
+    "fx": [
+     [
+      0,
+      "hit"
+     ]
+    ],
+    "end": 36.688233898305086
+   },
+   {
+    "src": "S0.4/cam",
+    "start": 36.688233898305086,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.5357142857142857,
+      0.49172266841501394,
+      0.7142857142857143
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "The name on the label",
+       "Was it wrong?",
+       "left"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "whoosh"
+     ]
+    ],
+    "end": 42.36375932203389
+   },
+   {
+    "src": "S0.4/cam",
+    "start": 42.36375932203389,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.31746031746031744
+     ],
+     "b": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.23809523809523808
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 44.995
+   },
+   {
+    "src": "S0.5/fit",
+    "start": 44.995,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [
+      [
+       "note",
+       0.3,
+       "Reverend Robert Walker Skating on Duddingston Loch",
+       "Its title at the Scottish National Gallery, Edinburgh",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 49.79732984293194
+   },
+   {
+    "src": "S0.5/fit",
+    "start": 49.79732984293194,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [
+      [
+       "note",
+       0.2,
+       "The Skating Minister",
+       "What most people call it",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 54.86280104712042
+   },
+   {
+    "src": "S0.5/cam",
+    "start": 54.86280104712042,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.4365079365079365
+     ],
+     "b": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.25793650793650796
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 58.61
+   }
+  ]
+ },
+ {
+  "id": "title",
+  "kind": "title",
+  "start": 58.61,
+  "dur": 5.0
+ },
+ {
+  "id": "card01",
+  "kind": "card",
+  "ch": "01",
+  "start": 63.61,
+  "dur": 3.4
+ },
+ {
+  "id": "ch01",
+  "kind": "chapter",
+  "ch": "01",
+  "start": 67.01,
+  "dur": 126.00999999999999,
+  "voice_at": 67.51,
+  "voice": "/Users/noor/Library/Application Support/Claude/scratch-workspaces/de4eafd7-e6df-49d4-adc4-653343fcd29b/c5d04477-44b0-4e3b-a068-7c4e8923302f/scratch-2026-11-29-71032d/skating-minister/voiceover/audio/01-the-man-on-the-ice.mp3",
+  "shots": [
+   {
+    "src": "S1.1/date",
+    "start": 0.0,
+    "sh": {
+     "k": "date",
+     "year": "1755",
+     "im": "main",
+     "v": [
+      0.7142857142857143,
+      0.3114243566628422,
+      0.35714285714285715
+     ],
+     "sub": "Born in Monkton, Ayrshire"
+    },
+    "fx": [],
+    "end": 5.931534883720929
+   },
+   {
+    "src": "S1.1/cam",
+    "start": 5.931534883720929,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.25793650793650796
+     ],
+     "b": [
+      0.6547619047619048,
+      0.37698737911817737,
+      0.5158730158730159
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "A family of ministers",
+       "His father and his grandfather",
+       "left"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 11.472
+   },
+   {
+    "src": "S1.2/date",
+    "start": 11.472,
+    "sh": {
+     "k": "date",
+     "year": "1760",
+     "im": "kolf",
+     "v": [
+      0.5,
+      0.5,
+      1
+     ],
+     "sub": "The family moves to Rotterdam"
+    },
+    "fx": [],
+    "end": 16.343445652173912
+   },
+   {
+    "src": "S1.2/cam",
+    "start": 16.343445652173912,
+    "sh": {
+     "k": "cam",
+     "im": "kolf",
+     "a": [
+      0.35,
+      0.62,
+      0.75
+     ],
+     "b": [
+      0.62,
+      0.62,
+      0.75
+     ],
+     "o": [
+      [
+       "note",
+       0.2,
+       "Holland",
+       "Rotterdam, in the Dutch Republic",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 23.138
+   },
+   {
+    "src": "S1.3/cam",
+    "start": 23.138,
+    "sh": {
+     "k": "cam",
+     "im": "avercamp",
+     "a": [
+      0.3,
+      0.62,
+      0.62
+     ],
+     "b": [
+      0.7,
+      0.64,
+      0.62
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 30.64704
+   },
+   {
+    "src": "S1.3/cam",
+    "start": 30.64704,
+    "sh": {
+     "k": "cam",
+     "im": "avercamp",
+     "a": [
+      0.5,
+      0.55,
+      1
+     ],
+     "b": [
+      0.5,
+      0.58,
+      0.85
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "Hendrick Avercamp",
+       "Winter landscape, about 1608",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 36.04610181818182
+   },
+   {
+    "src": "S1.3/cam",
+    "start": 36.04610181818182,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.3373015873015873
+     ],
+     "b": [
+      0.6547619047619048,
+      0.40976889034584496,
+      0.6349206349206349
+     ],
+     "o": [
+      [
+       "badge",
+       0.3,
+       "VERY LIKELY"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 40.804
+   },
+   {
+    "src": "S1.6/date",
+    "start": 40.804,
+    "sh": {
+     "k": "date",
+     "year": "1784",
+     "im": "edinburgh_prospect",
+     "v": [
+      0.5,
+      0.45,
+      1
+     ],
+     "sub": "Minister of the Canongate Kirk, Edinburgh"
+    },
+    "fx": [],
+    "end": 46.25
+   },
+   {
+    "src": "S1.6/cam",
+    "start": 46.25,
+    "sh": {
+     "k": "cam",
+     "im": "edinburgh_prospect",
+     "a": [
+      0.8,
+      0.48,
+      0.5
+     ],
+     "b": [
+      0.36,
+      0.48,
+      0.5
+     ],
+     "o": [
+      [
+       "note",
+       0.5,
+       "The Canongate",
+       "From the castle down to Holyrood",
+       "left"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.4,
+      "tick"
+     ]
+    ],
+    "end": 54.63
+   },
+   {
+    "src": "S1.8/cam",
+    "start": 54.63,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.2976190476190476
+     ],
+     "b": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.22817460317460317
+     ],
+     "o": [
+      [
+       "words",
+       3.02,
+       [
+        "Royal Company of Archers",
+        "Royal Society of Edinburgh",
+        "Edinburgh Skating Club"
+       ],
+       1.8
+      ]
+     ]
+    },
+    "fx": [
+     [
+      3.22,
+      "tick"
+     ],
+     [
+      7.71,
+      "tick"
+     ],
+     [
+      10.93,
+      "tick"
+     ]
+    ],
+    "end": 66.64076923076922
+   },
+   {
+    "src": "S1.8/date",
+    "start": 66.64076923076922,
+    "sh": {
+     "k": "date",
+     "year": "1780",
+     "im": "main",
+     "v": [
+      0.5,
+      0.7703655138501885,
+      1.0
+     ],
+     "sub": "January: he joins the Edinburgh Skating Club"
+    },
+    "fx": [],
+    "end": 70.844
+   },
+   {
+    "src": "S2.1/date",
+    "start": 70.844,
+    "sh": {
+     "k": "date",
+     "year": "1740s",
+     "im": "lees_duddingston",
+     "v": [
+      0.5,
+      0.5,
+      1
+     ],
+     "sub": "The Edinburgh Skating Club is founded"
+    },
+    "fx": [],
+    "end": 74.2171007751938
+   },
+   {
+    "src": "S2.1/cam",
+    "start": 74.2171007751938,
+    "sh": {
+     "k": "cam",
+     "im": "lees_duddingston",
+     "a": [
+      0.5,
+      0.55,
+      1
+     ],
+     "b": [
+      0.45,
+      0.6,
+      0.72
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "One of the first",
+       "Skating clubs anywhere (often said)",
+       "left"
+      ],
+      [
+       "foot",
+       0.6,
+       "Skating at Duddingston: Charles Lees, 1853"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 79.654
+   },
+   {
+    "src": "S2.3/cam",
+    "start": 79.654,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.49603174603174605,
+      0.6392394689395181,
+      0.7142857142857143
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 85.08723622047243
+   },
+   {
+    "src": "S2.3/hats",
+    "start": 85.08723622047243,
+    "sh": {
+     "k": "hats",
+     "im": "none",
+     "o": [
+      [
+       "circle",
+       1.69,
+       0
+      ],
+      [
+       "circle",
+       2.83,
+       1
+      ],
+      [
+       "hat",
+       4.66,
+       1
+      ],
+      [
+       "hat",
+       6.81,
+       2
+      ],
+      [
+       "hat",
+       9.65,
+       3
+      ]
+     ]
+    },
+    "fx": [
+     [
+      1.89,
+      "tick"
+     ],
+     [
+      3.03,
+      "tick"
+     ],
+     [
+      4.86,
+      "low"
+     ],
+     [
+      7.01,
+      "low"
+     ],
+     [
+      9.85,
+      "low"
+     ]
+    ],
+    "end": 96.301
+   },
+   {
+    "src": "S2.4/cam",
+    "start": 96.301,
+    "sh": {
+     "k": "cam",
+     "im": "lees_moon",
+     "a": [
+      0.5,
+      0.55,
+      1
+     ],
+     "b": [
+      0.5,
+      0.6,
+      0.85
+     ],
+     "o": [
+      [
+       "foot",
+       0.4,
+       "Charles Lees, Skaters: Duddingston Loch by Moonlight, 1857. Fleming Collection"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 99.87579569892473
+   },
+   {
+    "src": "S2.4/cam",
+    "start": 99.87579569892473,
+    "sh": {
+     "k": "cam",
+     "im": "lees_moon",
+     "a": [
+      0.8,
+      0.76,
+      0.45
+     ],
+     "b": [
+      0.86,
+      0.78,
+      0.32
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "Control, not speed",
+       "An early kind of figure skating",
+       "left"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 108.365
+   },
+   {
+    "src": "S2.5/fit",
+    "start": 108.365,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [],
+     "cx": 0.5
+    },
+    "fx": [],
+    "end": 113.74217514124294
+   },
+   {
+    "src": "S2.5/call",
+    "start": 113.74217514124294,
+    "sh": {
+     "k": "call",
+     "c": {
+      "im": "main",
+      "obj": [
+       0.6785714285714286,
+       0.44255040157351255,
+       0.06746031746031746,
+       0.05081134240288477
+      ],
+      "a": [
+       0.5952380952380952,
+       0.38518275692509424,
+       0.7142857142857143
+      ],
+      "b": [
+       0.6785714285714286,
+       0.44255040157351255,
+       0.35714285714285715
+      ],
+      "title": "Arms folded",
+      "note": "A pose for long, easy glides",
+      "side": "left",
+      "mode": "ring"
+     }
+    },
+    "fx": [],
+    "end": 120.862
+   },
+   {
+    "src": "S2.9/card",
+    "start": 120.862,
+    "sh": {
+     "k": "card",
+     "who": "THE GALLERY LABEL",
+     "text": "Sir Henry Raeburn",
+     "quote": false,
+     "foot": "1756 to 1823"
+    },
+    "fx": [
+     [
+      0,
+      "paper"
+     ]
+    ],
+    "end": 126.00999999999999
+   }
+  ]
+ },
+ {
+  "id": "card02",
+  "kind": "card",
+  "ch": "02",
+  "start": 193.01999999999998,
+  "dur": 3.4
+ },
+ {
+  "id": "ch02",
+  "kind": "chapter",
+  "ch": "02",
+  "start": 196.42,
+  "dur": 104.36,
+  "voice_at": 196.92,
+  "voice": "/Users/noor/Library/Application Support/Claude/scratch-workspaces/de4eafd7-e6df-49d4-adc4-653343fcd29b/c5d04477-44b0-4e3b-a068-7c4e8923302f/scratch-2026-11-29-71032d/skating-minister/voiceover/audio/02-the-painter-from-stockbridge.mp3",
+  "shots": [
+   {
+    "src": "S3.1/date",
+    "start": 0.0,
+    "sh": {
+     "k": "date",
+     "year": "1756",
+     "im": "raeburn_self",
+     "v": [
+      0.5,
+      0.4,
+      1
+     ],
+     "sub": "Born in Stockbridge, near Edinburgh"
+    },
+    "fx": [],
+    "end": 6.701521052631579
+   },
+   {
+    "src": "S3.1/fit",
+    "start": 6.701521052631579,
+    "sh": {
+     "k": "fit",
+     "im": "raeburn_self",
+     "o": [
+      [
+       "note",
+       0.3,
+       "Henry Raeburn",
+       "Orphaned young. A goldsmith's apprentice at 15",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 13.487
+   },
+   {
+    "src": "S3.2/cam",
+    "start": 13.487,
+    "sh": {
+     "k": "cam",
+     "im": "raeburn_self",
+     "a": [
+      0.5,
+      0.38,
+      0.8
+     ],
+     "b": [
+      0.5,
+      0.36,
+      0.55
+     ],
+     "o": [
+      [
+       "note",
+       0.4,
+       "Miniatures first",
+       "Largely self-taught",
+       "right"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.3,
+      "brush"
+     ]
+    ],
+    "end": 19.346775510204083
+   },
+   {
+    "src": "S3.2/fit",
+    "start": 19.346775510204083,
+    "sh": {
+     "k": "fit",
+     "im": "drummond",
+     "o": [
+      [
+       "note",
+       0.3,
+       "Portraits in oil",
+       "The Drummond Children, by Raeburn",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 23.988
+   },
+   {
+    "src": "S3.3/timeline",
+    "start": 23.988,
+    "sh": {
+     "k": "timeline",
+     "im": "raeburn_self",
+     "v": [
+      0.5,
+      0.45,
+      1
+     ],
+     "pts": [
+      [
+       "1784",
+       "Rome"
+      ],
+      [
+       "1786",
+       "Back in Edinburgh"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "tick"
+     ],
+     [
+      2.4,
+      "tick"
+     ]
+    ],
+    "end": 32.45016718266254
+   },
+   {
+    "src": "S3.3/cam",
+    "start": 32.45016718266254,
+    "sh": {
+     "k": "cam",
+     "im": "edinburgh_prospect",
+     "a": [
+      0.5,
+      0.45,
+      1
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.8
+     ],
+     "o": [
+      [
+       "note",
+       0.4,
+       "Scotland's leading portrait painter",
+       "For almost forty years",
+       "left"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 35.681176470588234
+   },
+   {
+    "src": "S3.3/cam",
+    "start": 35.681176470588234,
+    "sh": {
+     "k": "cam",
+     "im": "glengarry",
+     "a": [
+      0.45,
+      0.38,
+      0.95
+     ],
+     "b": [
+      0.42,
+      0.3,
+      0.62
+     ],
+     "o": [
+      [
+       "note",
+       0.4,
+       "If you mattered",
+       "Raeburn painted you",
+       "left"
+      ],
+      [
+       "foot",
+       0.6,
+       "Henry Raeburn, Colonel Alastair Ranaldson Macdonell of Glengarry, 1812. Scottish National Gallery"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 44.52798761609907
+   },
+   {
+    "src": "S3.3/timeline",
+    "start": 44.52798761609907,
+    "sh": {
+     "k": "timeline",
+     "im": "raeburn_self",
+     "v": [
+      0.5,
+      0.45,
+      1
+     ],
+     "pts": [
+      [
+       "1822",
+       "Sir Henry Raeburn"
+      ],
+      [
+       "1823",
+       "Dies"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "tick"
+     ],
+     [
+      1.6,
+      "tick"
+     ]
+    ],
+    "end": 49.436
+   },
+   {
+    "src": "S3.5/fit",
+    "start": 49.436,
+    "sh": {
+     "k": "fit",
+     "im": "glengarry",
+     "o": [
+      [
+       "note",
+       0.4,
+       "Colonel Alastair Macdonell of Glengarry",
+       "Henry Raeburn",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 56.22832258064516
+   },
+   {
+    "src": "S3.5/cam",
+    "start": 56.22832258064516,
+    "sh": {
+     "k": "cam",
+     "im": "glengarry",
+     "a": [
+      0.42,
+      0.34,
+      0.95
+     ],
+     "b": [
+      0.42,
+      0.35,
+      0.88
+     ],
+     "o": [
+      [
+       "ring",
+       0.2,
+       [
+        0.452,
+        0.262,
+        0.06,
+        0.04
+       ]
+      ],
+      [
+       "tag",
+       0.5,
+       [
+        0.64,
+        0.262
+       ],
+       "Hard light on the face"
+      ],
+      [
+       "ring",
+       2.18,
+       [
+        0.42,
+        0.48,
+        0.12,
+        0.06
+       ]
+      ],
+      [
+       "tag",
+       2.18,
+       [
+        0.42,
+        0.555
+       ],
+       "Loose, bright strokes"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "tick"
+     ],
+     [
+      2.38,
+      "tick"
+     ]
+    ],
+    "end": 62.422
+   },
+   {
+    "src": "S3.6/split",
+    "start": 62.422,
+    "sh": {
+     "k": "split",
+     "parts": [
+      [
+       "raeburn_self",
+       [
+        0.5,
+        0.42,
+        0.95
+       ],
+       "Raeburn"
+      ],
+      [
+       "main",
+       [
+        0.6944444444444444,
+        0.36059662350434357,
+        0.5952380952380952
+       ],
+       "Walker"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 65.36286419753085
+   },
+   {
+    "src": "S3.6/letter",
+    "start": 65.36286419753085,
+    "sh": {
+     "k": "letter",
+     "im": "none",
+     "head": "Walker's will, 1798 (summary)",
+     "lines": [
+      "Nine trustees for my estate.",
+      "One of them: Henry Raeburn."
+     ],
+     "o": [
+      [
+       "badge",
+       0.3,
+       "WALKER'S WILL"
+      ],
+      [
+       "typed",
+       0.1,
+       0
+      ],
+      [
+       "typed",
+       2.56,
+       1
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0,
+      "paper"
+     ],
+     [
+      0.25,
+      "type"
+     ],
+     [
+      2.76,
+      "type"
+     ]
+    ],
+    "end": 74.642
+   },
+   {
+    "src": "S3.7/fit",
+    "start": 74.642,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [],
+     "cx": 0.5
+    },
+    "fx": [],
+    "end": 82.03689164086687
+   },
+   {
+    "src": "S3.7/split",
+    "start": 82.03689164086687,
+    "sh": {
+     "k": "split",
+     "parts": [
+      [
+       "glengarry",
+       [
+        0.4,
+        0.4,
+        0.95
+       ],
+       "Glengarry"
+      ],
+      [
+       "main",
+       [
+        0.5,
+        0.5408949352565153,
+        0.8928571428571429
+       ],
+       "The skating minister"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 85.38066873065016
+   },
+   {
+    "src": "S3.7/cam",
+    "start": 85.38066873065016,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5245041796426815,
+      0.9126984126984127
+     ],
+     "o": [
+      [
+       "words",
+       0.1,
+       [
+        "Small",
+        "Careful drawing",
+        "Soft, even light",
+        "In motion"
+       ],
+       1.3
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "tick"
+     ],
+     [
+      1.5,
+      "tick"
+     ],
+     [
+      2.8,
+      "tick"
+     ],
+     [
+      4.1,
+      "tick"
+     ]
+    ],
+    "end": 92.3897399380805
+   },
+   {
+    "src": "S3.7/cam",
+    "start": 92.3897399380805,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.35714285714285715
+     ],
+     "b": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.25793650793650796
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 96.012
+   },
+   {
+    "src": "S3.8/cam",
+    "start": 96.012,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.45634920634920634,
+      0.5572856908703491,
+      0.873015873015873
+     ],
+     "o": [
+      [
+       "spot",
+       0.5,
+       [
+        [
+         2300,
+         3400,
+         1500,
+         2300
+        ]
+       ],
+       0.88
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 104.36
+   }
+  ]
+ },
+ {
+  "id": "card03",
+  "kind": "card",
+  "ch": "03",
+  "start": 300.78,
+  "dur": 3.4
+ },
+ {
+  "id": "ch03",
+  "kind": "chapter",
+  "ch": "03",
+  "start": 304.17999999999995,
+  "dur": 89.05,
+  "voice_at": 304.67999999999995,
+  "voice": "/Users/noor/Library/Application Support/Claude/scratch-workspaces/de4eafd7-e6df-49d4-adc4-653343fcd29b/c5d04477-44b0-4e3b-a068-7c4e8923302f/scratch-2026-11-29-71032d/skating-minister/voiceover/audio/03-the-painting-nobody-knew.mp3",
+  "shots": [
+   {
+    "src": "S4.1/date",
+    "start": 0.0,
+    "sh": {
+     "k": "date",
+     "year": "1808",
+     "im": "main",
+     "v": [
+      0.7142857142857143,
+      0.3114243566628422,
+      0.35714285714285715
+     ],
+     "sub": "Robert Walker dies"
+    },
+    "fx": [],
+    "end": 3.8757692307692313
+   },
+   {
+    "src": "S4.1/timeline",
+    "start": 3.8757692307692313,
+    "sh": {
+     "k": "timeline",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "pts": [
+      [
+       "Jean",
+       "His widow"
+      ],
+      [
+       "A daughter",
+       ""
+      ],
+      [
+       "A granddaughter",
+       ""
+      ],
+      [
+       "Beatrix Scott",
+       "Great-granddaughter"
+      ]
+     ],
+     "ys": 52,
+     "o": [
+      [
+       "badge",
+       0.3,
+       "FAMILY ACCOUNT"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "tick"
+     ],
+     [
+      2.5,
+      "tick"
+     ],
+     [
+      4.8,
+      "tick"
+     ],
+     [
+      7.1,
+      "tick"
+     ]
+    ],
+    "end": 15.419
+   },
+   {
+    "src": "S4.3/date",
+    "start": 15.419,
+    "sh": {
+     "k": "date",
+     "year": "1914",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "For sale at Christie's, London"
+    },
+    "fx": [],
+    "end": 19.60925541125541
+   },
+   {
+    "src": "S4.3/card",
+    "start": 19.60925541125541,
+    "sh": {
+     "k": "card",
+     "who": "CHRISTIE'S, 1914",
+     "text": "Unsold. It goes back home.",
+     "quote": false
+    },
+    "fx": [],
+    "end": 22.798852813852815
+   },
+   {
+    "src": "S4.3/card",
+    "start": 22.798852813852815,
+    "sh": {
+     "k": "card",
+     "who": "A CRITIC'S PRIVATE NOTE",
+     "text": "Not a Raeburn",
+     "quote": false,
+     "foot": "Found by later research"
+    },
+    "fx": [
+     [
+      0,
+      "low"
+     ]
+    ],
+    "end": 30.466
+   },
+   {
+    "src": "S4.4/date",
+    "start": 30.466,
+    "sh": {
+     "k": "date",
+     "year": "1926",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "Sold privately for \u00a3700 to Miss Lucy Hume"
+    },
+    "fx": [],
+    "end": 36.91587962962963
+   },
+   {
+    "src": "S4.4/card",
+    "start": 36.91587962962963,
+    "sh": {
+     "k": "card",
+     "who": "A TYPED NOTE",
+     "text": "From Beatrix Scott",
+     "quote": false,
+     "foot": "The main written evidence for the story"
+    },
+    "fx": [
+     [
+      0,
+      "paper"
+     ]
+    ],
+    "end": 45.887
+   },
+   {
+    "src": "S4.5/letter",
+    "start": 45.887,
+    "sh": {
+     "k": "letter",
+     "im": "none",
+     "head": "What the typed note says (summary)",
+     "lines": [
+      "Painted by Raeburn in 1784.",
+      "Raeburn thought it his masterpiece.",
+      "Given by Raeburn to the widow."
+     ],
+     "o": [
+      [
+       "badge",
+       0.3,
+       "FAMILY ACCOUNT"
+      ],
+      [
+       "typed",
+       0.54,
+       0
+      ],
+      [
+       "typed",
+       4.19,
+       1
+      ],
+      [
+       "typed",
+       7.63,
+       2
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.74,
+      "tick"
+     ],
+     [
+      4.39,
+      "tick"
+     ],
+     [
+      7.83,
+      "tick"
+     ]
+    ],
+    "end": 58.693
+   },
+   {
+    "src": "S4.6/timeline",
+    "start": 58.693,
+    "sh": {
+     "k": "timeline",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "pts": [
+      [
+       "1784",
+       "Raeburn leaves for Rome"
+      ],
+      [
+       "About 1795",
+       "The gallery's date"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "tick"
+     ],
+     [
+      5.5,
+      "hit"
+     ]
+    ],
+    "end": 72.239
+   },
+   {
+    "src": "S4.7/date",
+    "start": 72.239,
+    "sh": {
+     "k": "date",
+     "year": "1949",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "Christie's again: a sale of sporting pictures"
+    },
+    "fx": [],
+    "end": 77.97027272727273
+   },
+   {
+    "src": "S4.7/cam",
+    "start": 77.97027272727273,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.49172266841501394,
+      1.0
+     ],
+     "b": [
+      0.5357142857142857,
+      0.42615964595967876,
+      0.8333333333333334
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "Ellis Waterhouse",
+       "Director, National Gallery of Scotland",
+       "left"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 84.13762055335968
+   },
+   {
+    "src": "S4.7/card",
+    "start": 84.13762055335968,
+    "sh": {
+     "k": "card",
+     "who": "1949",
+     "text": "Bought for \u00a3525",
+     "quote": false,
+     "foot": "National Gallery of Scotland"
+    },
+    "fx": [],
+    "end": 89.05
+   }
+  ]
+ },
+ {
+  "id": "card04",
+  "kind": "card",
+  "ch": "04",
+  "start": 393.22999999999996,
+  "dur": 3.4
+ },
+ {
+  "id": "ch04",
+  "kind": "chapter",
+  "ch": "04",
+  "start": 396.62999999999994,
+  "dur": 111.91,
+  "voice_at": 397.12999999999994,
+  "voice": "/Users/noor/Library/Application Support/Claude/scratch-workspaces/de4eafd7-e6df-49d4-adc4-653343fcd29b/c5d04477-44b0-4e3b-a068-7c4e8923302f/scratch-2026-11-29-71032d/skating-minister/voiceover/audio/04-the-frenchman-in-edinburgh.mp3",
+  "shots": [
+   {
+    "src": "S5.1/date",
+    "start": 0.0,
+    "sh": {
+     "k": "date",
+     "year": "2005",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "Stephen Lloyd, Scottish National Portrait Gallery"
+    },
+    "fx": [
+     [
+      0,
+      "hit"
+     ]
+    ],
+    "end": 5.396007380073801
+   },
+   {
+    "src": "S5.1/card",
+    "start": 5.396007380073801,
+    "sh": {
+     "k": "card",
+     "who": "THE BURLINGTON MAGAZINE",
+     "text": "A new argument",
+     "quote": false,
+     "foot": "One of the most respected art journals"
+    },
+    "fx": [],
+    "end": 11.215896678966791
+   },
+   {
+    "src": "S5.1/card",
+    "start": 11.215896678966791,
+    "sh": {
+     "k": "card",
+     "who": "STEPHEN LLOYD'S ARGUMENT",
+     "text": "Not Raeburn, but Henri-Pierre Danloux",
+     "quote": false
+    },
+    "fx": [],
+    "end": 17.452
+   },
+   {
+    "src": "S5.2/fit",
+    "start": 17.452,
+    "sh": {
+     "k": "fit",
+     "im": "danloux_duthe",
+     "o": [
+      [
+       "note",
+       0.4,
+       "Henri-Pierre Danloux",
+       "French portrait painter, born 1753",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 26.258699300699302
+   },
+   {
+    "src": "S5.2/date",
+    "start": 26.258699300699302,
+    "sh": {
+     "k": "date",
+     "year": "1792",
+     "im": "danloux_duthe",
+     "v": [
+      0.5,
+      0.4,
+      1
+     ],
+     "sub": "Danloux settles in London"
+    },
+    "fx": [],
+    "end": 29.099
+   },
+   {
+    "src": "S5.3/date",
+    "start": 29.099,
+    "sh": {
+     "k": "date",
+     "year": "1796\u201398",
+     "im": "edinburgh_prospect",
+     "v": [
+      0.5,
+      0.45,
+      1
+     ],
+     "sub": "Danloux in Edinburgh"
+    },
+    "fx": [],
+    "end": 34.71015789473684
+   },
+   {
+    "src": "S5.3/fit",
+    "start": 34.71015789473684,
+    "sh": {
+     "k": "fit",
+     "im": "danloux_artois",
+     "o": [
+      [
+       "note",
+       0.3,
+       "The Comte d'Artois",
+       "Painted by Danloux",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 41.19578195488722
+   },
+   {
+    "src": "S5.3/cam",
+    "start": 41.19578195488722,
+    "sh": {
+     "k": "cam",
+     "im": "edinburgh_prospect",
+     "a": [
+      0.4,
+      0.5,
+      0.55
+     ],
+     "b": [
+      0.34,
+      0.5,
+      0.45
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "The Palace of Holyrood",
+       "Home of the exiled prince",
+       "left"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 45.49524060150376
+   },
+   {
+    "src": "S5.3/cam",
+    "start": 45.49524060150376,
+    "sh": {
+     "k": "cam",
+     "im": "danloux_artois",
+     "a": [
+      0.5,
+      0.45,
+      0.9
+     ],
+     "b": [
+      0.5,
+      0.3,
+      0.6
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 49.083
+   },
+   {
+    "src": "S5.6/sizes",
+    "start": 49.083,
+    "sh": {
+     "k": "sizes",
+     "im": "none",
+     "title": "LLOYD'S REASON 1: THE SIZE",
+     "items": [
+      [
+       "glengarry",
+       242,
+       151,
+       "A Raeburn full-length",
+       "Glengarry, 242 \u00d7 151 cm"
+      ],
+      [
+       "main",
+       76,
+       64,
+       "The Skating Minister",
+       "76 \u00d7 64 cm"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.3,
+      "swell"
+     ],
+     [
+      1.2,
+      "tick"
+     ]
+    ],
+    "end": 55.76194970414201
+   },
+   {
+    "src": "S5.6/weave",
+    "start": 55.76194970414201,
+    "sh": {
+     "k": "weave"
+    },
+    "fx": [
+     [
+      0.3,
+      "tick"
+     ],
+     [
+      1.7,
+      "tick"
+     ]
+    ],
+    "end": 62.3002899408284
+   },
+   {
+    "src": "S5.6/cam",
+    "start": 62.3002899408284,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.21825396825396826,
+      0.47533191280118015,
+      0.2976190476190476
+     ],
+     "b": [
+      0.21825396825396826,
+      0.47533191280118015,
+      0.21825396825396826
+     ],
+     "o": [
+      [
+       "note",
+       0.3,
+       "The cracks",
+       "Unlike Raeburn's other oils",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 66.9404023668639
+   },
+   {
+    "src": "S5.6/split",
+    "start": 66.9404023668639,
+    "sh": {
+     "k": "split",
+     "parts": [
+      [
+       "glengarry",
+       [
+        0.4,
+        0.4,
+        0.95
+       ],
+       "Glengarry"
+      ],
+      [
+       "main",
+       [
+        0.5,
+        0.5408949352565153,
+        0.8928571428571429
+       ],
+       "The skating minister"
+      ]
+     ],
+     "foot": "Cool, even light, little shadow"
+    },
+    "fx": [],
+    "end": 73.446
+   },
+   {
+    "src": "S5.9/card",
+    "start": 73.446,
+    "sh": {
+     "k": "card",
+     "who": "ONE BIG PROBLEM",
+     "text": "No document links Danloux to this painting",
+     "quote": false
+    },
+    "fx": [
+     [
+      0,
+      "low"
+     ]
+    ],
+    "end": 79.20826630434783
+   },
+   {
+    "src": "S5.9/card",
+    "start": 79.20826630434783,
+    "sh": {
+     "k": "card",
+     "who": "DANLOUX'S JOURNAL",
+     "text": "Walker: not mentioned",
+     "quote": false
+    },
+    "fx": [
+     [
+      0,
+      "paper"
+     ]
+    ],
+    "end": 85.959
+   },
+   {
+    "src": "S5.10/fit",
+    "start": 85.959,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [],
+     "cx": 0.5
+    },
+    "fx": [],
+    "end": 89.04391603053435
+   },
+   {
+    "src": "S5.10/card",
+    "start": 89.04391603053435,
+    "sh": {
+     "k": "card",
+     "who": "THE GALLERY LABEL",
+     "text": "Sir Henry Raeburn",
+     "quote": false,
+     "foot": "Now with a line about the new research"
+    },
+    "fx": [
+     [
+      0,
+      "paper"
+     ]
+    ],
+    "end": 95.21374809160305
+   },
+   {
+    "src": "S5.10/card",
+    "start": 95.21374809160305,
+    "sh": {
+     "k": "card",
+     "who": "MICHAEL CLARKE, GALLERY DIRECTOR",
+     "text": "\u201cCircumstantial\u201d",
+     "quote": true,
+     "foot": "Though he admitted he was \u201cwavering\u201d"
+    },
+    "fx": [],
+    "end": 102.407
+   },
+   {
+    "src": "S5.11/cam",
+    "start": 102.407,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.49172266841501394,
+      0.9126984126984127
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 105.44141025641025
+   },
+   {
+    "src": "S5.11/xray",
+    "start": 105.44141025641025,
+    "sh": {
+     "k": "xray",
+     "phase": "tease"
+    },
+    "fx": [
+     [
+      0.3,
+      "scan"
+     ]
+    ],
+    "end": 111.91
+   }
+  ]
+ },
+ {
+  "id": "card05",
+  "kind": "card",
+  "ch": "05",
+  "start": 508.53999999999996,
+  "dur": 3.4
+ },
+ {
+  "id": "ch05",
+  "kind": "chapter",
+  "ch": "05",
+  "start": 511.93999999999994,
+  "dur": 107.23,
+  "voice_at": 512.4399999999999,
+  "voice": "/Users/noor/Library/Application Support/Claude/scratch-workspaces/de4eafd7-e6df-49d4-adc4-653343fcd29b/c5d04477-44b0-4e3b-a068-7c4e8923302f/scratch-2026-11-29-71032d/skating-minister/voiceover/audio/05-what-the-x-ray-showed.mp3",
+  "shots": [
+   {
+    "src": "S6.2/xdiag",
+    "start": 0.0,
+    "sh": {
+     "k": "xdiag",
+     "im": "none",
+     "cue": {
+      "beams": 0.5,
+      "lead": 2.93,
+      "film": 9.36
+     }
+    },
+    "fx": [
+     [
+      0.4,
+      "scan"
+     ],
+     [
+      3.03,
+      "hit"
+     ],
+     [
+      9.46,
+      "swell"
+     ]
+    ],
+    "end": 11.827
+   },
+   {
+    "src": "S6.3/cam",
+    "start": 11.827,
+    "sh": {
+     "k": "cam",
+     "im": "glengarry",
+     "a": [
+      0.38,
+      0.27,
+      0.8
+     ],
+     "b": [
+      0.38,
+      0.26,
+      0.55
+     ],
+     "o": [
+      [
+       "badge",
+       0.3,
+       "ACCORDING TO LLOYD"
+      ],
+      [
+       "foot",
+       0.3,
+       "Henry Raeburn, Colonel Alastair Ranaldson Macdonell of Glengarry, 1812. Scottish National Gallery"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 15.4585
+   },
+   {
+    "src": "S6.3/xglen",
+    "start": 15.4585,
+    "sh": {
+     "k": "xglen",
+     "im": "glengarry",
+     "o": [
+      [
+       "badge",
+       0.2,
+       "ACCORDING TO LLOYD"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.3,
+      "scan"
+     ]
+    ],
+    "end": 23.994
+   },
+   {
+    "src": "S6.4/xray",
+    "start": 23.994,
+    "sh": {
+     "k": "xray",
+     "phase": "scan",
+     "im": "main",
+     "o": [
+      [
+       "badge",
+       0.2,
+       "LLOYD'S REPORT"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.4,
+      "scan"
+     ]
+    ],
+    "end": 30.33461797752809
+   },
+   {
+    "src": "S6.4/xray",
+    "start": 30.33461797752809,
+    "sh": {
+     "k": "xray",
+     "phase": "hold",
+     "im": "main",
+     "o": [
+      [
+       "ring",
+       0.3,
+       [
+        3650,
+        1830,
+        210,
+        260
+       ]
+      ],
+      [
+       "note",
+       1.36,
+       "\u201cUtterly alien\u201d",
+       "Lloyd: not how Raeburn worked",
+       "left"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.2,
+      "hit"
+     ]
+    ],
+    "end": 35.659
+   },
+   {
+    "src": "S6.6/fit",
+    "start": 35.659,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [],
+     "cx": 0.5
+    },
+    "fx": [],
+    "end": 38.11579012345679
+   },
+   {
+    "src": "S6.6/card",
+    "start": 38.11579012345679,
+    "sh": {
+     "k": "card",
+     "who": "THE OTHER SIDE",
+     "text": "Duncan Thomson",
+     "quote": false,
+     "foot": "Former director, Scottish National Portrait Gallery"
+    },
+    "fx": [],
+    "end": 46.59171604938271
+   },
+   {
+    "src": "S6.6/date",
+    "start": 46.59171604938271,
+    "sh": {
+     "k": "date",
+     "year": "2006",
+     "im": "main",
+     "v": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "sub": "Thomson replies in The Burlington Magazine"
+    },
+    "fx": [],
+    "end": 51.184
+   },
+   {
+    "src": "S6.7/cam",
+    "start": 51.184,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.327815112276676,
+      1.0
+     ],
+     "o": [
+      [
+       "badge",
+       0.3,
+       "THE DEFENDERS' VIEW"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 56.022
+   },
+   {
+    "src": "S6.7/call",
+    "start": 56.022,
+    "sh": {
+     "k": "call",
+     "c": {
+      "im": "main",
+      "obj": [
+       0.6944444444444444,
+       0.23766595640059007,
+       0.09523809523809523,
+       0.04261596459596787
+      ],
+      "a": [
+       0.5,
+       0.327815112276676,
+       1.0
+      ],
+      "b": [
+       0.6746031746031746,
+       0.29503360104900833,
+       0.4365079365079365
+      ],
+      "title": "The hat",
+      "note": "Its angle was changed",
+      "side": "left",
+      "mode": "ring"
+     }
+    },
+    "fx": [],
+    "end": 59.38499999999999
+   },
+   {
+    "src": "S6.7/call",
+    "start": 59.38499999999999,
+    "sh": {
+     "k": "call",
+     "c": {
+      "im": "main",
+      "obj": [
+       0.5257936507936508,
+       0.9326339944271431,
+       0.10317460317460317,
+       0.024586133420750698
+      ],
+      "a": [
+       0.5,
+       0.7703655138501885,
+       1.0
+      ],
+      "b": [
+       0.5158730158730159,
+       0.9014915587608588,
+       0.47619047619047616
+      ],
+      "title": "Scratched lines",
+      "note": "Made with the end of the brush",
+      "side": "right",
+      "mode": "ring"
+     }
+    },
+    "fx": [],
+    "end": 63.39699999999999
+   },
+   {
+    "src": "S6.7/cam",
+    "start": 63.39699999999999,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.6746031746031746,
+      0.29503360104900833,
+      0.4365079365079365
+     ],
+     "b": [
+      0.7063492063492064,
+      0.327815112276676,
+      0.2976190476190476
+     ],
+     "o": [
+      [
+       "ring",
+       0.3,
+       [
+        3700,
+        1800,
+        90,
+        80
+       ]
+      ],
+      [
+       "tag",
+       0.5,
+       [
+        3700,
+        1640
+       ],
+       "Scuffed pink"
+      ],
+      [
+       "ring",
+       1.94,
+       [
+        3560,
+        2130,
+        140,
+        180
+       ]
+      ],
+      [
+       "tag",
+       1.94,
+       [
+        3560,
+        2380
+       ],
+       "Coat through the neckcloth"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0.3,
+      "tick"
+     ],
+     [
+      2.14,
+      "tick"
+     ]
+    ],
+    "end": 70.192
+   },
+   {
+    "src": "S6.8/xray",
+    "start": 70.192,
+    "sh": {
+     "k": "xray",
+     "phase": "hold",
+     "im": "main",
+     "o": [
+      [
+       "badge",
+       0.2,
+       "THOMSON'S REPLY"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 76.75795808383234
+   },
+   {
+    "src": "S6.8/fit",
+    "start": 76.75795808383234,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [
+      [
+       "note",
+       0.3,
+       "A private picture?",
+       "Of a friend",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 81.235
+   },
+   {
+    "src": "S6.10/fit",
+    "start": 81.235,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [
+      [
+       "badge",
+       0.3,
+       "MUSEUM VIEW"
+      ],
+      [
+       "note",
+       0.5,
+       "Sir Henry Raeburn",
+       "The gallery's attribution today",
+       "right"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 87.68291515151515
+   },
+   {
+    "src": "S6.10/card",
+    "start": 87.68291515151515,
+    "sh": {
+     "k": "card",
+     "who": "THE GALLERY, 2022",
+     "text": "No \u201cconcrete or convincing\u201d evidence",
+     "quote": false,
+     "foot": "To change the attribution"
+    },
+    "fx": [],
+    "end": 94.206
+   },
+   {
+    "src": "S6.11/cam",
+    "start": 94.206,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.5,
+      0.5408949352565153,
+      1.0
+     ],
+     "b": [
+      0.47619047619047616,
+      0.5408949352565153,
+      0.873015873015873
+     ],
+     "o": [
+      [
+       "spot",
+       0.5,
+       [
+        [
+         2300,
+         3400,
+         1500,
+         2300
+        ]
+       ],
+       0.6
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 98.31755421686748
+   },
+   {
+    "src": "S6.11/card",
+    "start": 98.31755421686748,
+    "sh": {
+     "k": "card",
+     "who": "STILL MISSING",
+     "text": "A letter, a bill, or a diary entry",
+     "quote": false,
+     "foot": "From the 1790s, naming the painter"
+    },
+    "fx": [
+     [
+      0,
+      "low"
+     ]
+    ],
+    "end": 107.23
+   }
+  ]
+ },
+ {
+  "id": "card06",
+  "kind": "card",
+  "ch": "06",
+  "start": 619.17,
+  "dur": 3.4
+ },
+ {
+  "id": "ch06",
+  "kind": "chapter",
+  "ch": "06",
+  "start": 622.5699999999999,
+  "dur": 71.7,
+  "voice_at": 623.0699999999999,
+  "voice": "/Users/noor/Library/Application Support/Claude/scratch-workspaces/de4eafd7-e6df-49d4-adc4-653343fcd29b/c5d04477-44b0-4e3b-a068-7c4e8923302f/scratch-2026-11-29-71032d/skating-minister/voiceover/audio/06-alone-on-the-ice.mp3",
+  "shots": [
+   {
+    "src": "S7.1/cam",
+    "start": 0.0,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.3373015873015873
+     ],
+     "b": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.23809523809523808
+     ],
+     "o": [
+      [
+       "words",
+       4.95,
+       [
+        "The family's word",
+        "The skating club",
+        "Even Lloyd agrees"
+       ],
+       1.5
+      ]
+     ]
+    },
+    "fx": [
+     [
+      5.15,
+      "tick"
+     ],
+     [
+      6.29,
+      "tick"
+     ],
+     [
+      8.41,
+      "tick"
+     ]
+    ],
+    "end": 10.715
+   },
+   {
+    "src": "S7.2/split",
+    "start": 10.715,
+    "sh": {
+     "k": "split",
+     "parts": [
+      [
+       "raeburn_self",
+       [
+        0.5,
+        0.42,
+        0.95
+       ],
+       "Trusted by Walker"
+      ],
+      [
+       "danloux_artois",
+       [
+        0.5,
+        0.32,
+        0.9
+       ],
+       "In Edinburgh, 1796\u201398"
+      ]
+     ]
+    },
+    "fx": [],
+    "end": 17.018881856540084
+   },
+   {
+    "src": "S7.2/card",
+    "start": 17.018881856540084,
+    "sh": {
+     "k": "card",
+     "who": "THE ONLY LINK TO RAEBURN",
+     "text": "A family memory",
+     "quote": false,
+     "foot": "Written down more than 100 years later"
+    },
+    "fx": [
+     [
+      0,
+      "paper"
+     ]
+    ],
+    "end": 24.897
+   },
+   {
+    "src": "S7.3/fit",
+    "start": 24.897,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [],
+     "cx": 0.5
+    },
+    "fx": [],
+    "end": 28.361435483870967
+   },
+   {
+    "src": "S7.3/split",
+    "start": 28.361435483870967,
+    "sh": {
+     "k": "split",
+     "parts": [
+      [
+       "raeburn_self",
+       [
+        0.5,
+        0.42,
+        0.95
+       ],
+       "Raeburn?"
+      ],
+      [
+       "danloux_artois",
+       [
+        0.5,
+        0.32,
+        0.9
+       ],
+       "Danloux?"
+      ]
+     ]
+    },
+    "fx": [
+     [
+      0,
+      "low"
+     ]
+    ],
+    "end": 35.01858602150537
+   },
+   {
+    "src": "S7.3/cam",
+    "start": 35.01858602150537,
+    "sh": {
+     "k": "cam",
+     "im": "main",
+     "a": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.35714285714285715
+     ],
+     "b": [
+      0.7142857142857143,
+      0.30322897885592526,
+      0.25793650793650796
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 38.132
+   },
+   {
+    "src": "S7.6/cam",
+    "start": 38.132,
+    "sh": {
+     "k": "cam",
+     "im": "lees_duddingston",
+     "a": [
+      0.5,
+      0.55,
+      1
+     ],
+     "b": [
+      0.5,
+      0.6,
+      0.82
+     ],
+     "o": []
+    },
+    "fx": [],
+    "end": 44.54265957446808
+   },
+   {
+    "src": "S7.6/fit",
+    "start": 44.54265957446808,
+    "sh": {
+     "k": "fit",
+     "im": "main",
+     "o": [],
+     "cx": 0.5
+    },
+    "fx": [],
+    "end": 48.665
+   },
+   {
+    "src": "S7.7/end",
+    "start": 48.665,
+    "sh": {
+     "k": "end"
+    },
+    "fx": [],
+    "end": 71.7
+   }
+  ]
+ }
+]

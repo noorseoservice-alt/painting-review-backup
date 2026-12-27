@@ -1,0 +1,407 @@
+
+== 0:00.00  ch1  (41.1s)  music -> False Vacuum Decay
+0:00.00  SHOT  paint
+0:00.30    VOICE S1.1 starts
+0:03.60    voice S1.1 ends
+0:04.72    cue S1.2: (paragraph start)
+0:04.72    VOICE S1.2 starts
+0:06.02    voice S1.2 ends
+0:06.60    cue S1.3: (paragraph start)
+0:06.60    VOICE S1.3 starts
+0:08.90    cue S1.3: A prison cell
+0:10.44    cue S1.3: An old teacher
+0:13.52    cue S1.3: His friends
+0:14.90    voice S1.3 ends
+0:15.80    cue S1.4: (paragraph start)
+0:15.80    VOICE S1.4 starts
+0:19.36    cue S1.4: An old man in gray
+0:24.04    cue S1.4: He isn't crying
+0:25.70    cue S1.4: He isn't even
+0:27.26    voice S1.4 ends
+0:28.38    cue S1.5: (paragraph start)
+0:28.38    VOICE S1.5 starts
+0:33.88    cue S1.5: everything behind
+0:36.14    voice S1.5 ends
+0:37.12    cue S1.6: (paragraph start)
+0:37.12    VOICE S1.6 starts
+0:38.66    cue S1.6: First, look
+0:40.20    voice S1.6 ends
+
+== 0:41.07  card2  (3.0s)  music -> EBB
+
+== 0:44.07  ch2  (56.9s)
+0:44.07  SHOT  paint
+0:44.37    VOICE S2.1 starts
+0:46.15    cue S2.1: and he isn't
+0:47.93    voice S2.1 ends
+0:48.53    cue S2.2: (paragraph start)
+0:48.53    VOICE S2.2 starts
+0:51.51    cue S2.2: in three
+0:54.31    cue S2.2: The city has
+0:56.37    cue S2.2: for disrespecting
+0:58.43    cue S2.2: and corrupting
+1:00.93    cue S2.2: That cup
+1:02.67    voice S2.2 ends
+1:03.45    cue S2.3: (paragraph start)
+1:03.45    VOICE S2.3 starts
+1:05.33    cue S2.3: One hand points
+1:07.27    cue S2.3: the other drifts
+1:09.51    cue S2.3: as if someone
+1:11.59  SHOT  img
+1:11.79    cue S2.4: (paragraph start)
+1:11.79    voice S2.3 ends
+1:11.79    VOICE S2.4 starts
+1:14.97    cue S2.4: worked hard
+1:17.39  SHOT  paint
+1:17.59    cue S2.4: When the Metropolitan
+1:21.55    cue S2.4: the arm had
+1:24.39    cue S2.4: And two of
+1:27.69    voice S2.4 ends
+1:28.57    cue S2.5: (paragraph start)
+1:28.57    VOICE S2.5 starts
+1:30.23    cue S2.5: and let
+1:32.17    voice S2.5 ends
+1:33.01    cue S2.6: (paragraph start)
+1:33.01    VOICE S2.6 starts
+1:34.17    cue S2.6: But a stretched
+1:37.61    cue S2.6: This one has
+1:40.11    voice S2.6 ends
+
+== 1:40.93  card3  (3.0s)  music -> Red Shift
+
+== 1:43.93  ch3  (30.5s)
+1:43.93  SHOT  paint
+1:44.23    VOICE S3.1 starts
+1:47.35    voice S3.1 ends
+1:48.03    cue S3.2: (paragraph start)
+1:48.03    VOICE S3.2 starts
+1:49.21    cue S3.2: and covering
+1:51.09    voice S3.2 ends
+1:52.17    cue S3.3: (paragraph start)
+1:52.17    VOICE S3.3 starts
+1:55.03    cue S3.3: His arm
+1:58.05    cue S3.3: The rest of him
+2:00.69    voice S3.3 ends
+2:01.77    cue S3.4: (paragraph start)
+2:01.77    VOICE S3.4 starts
+2:05.27    cue S3.4: He calls
+2:10.75    cue S3.4: Then he bursts
+2:12.65    cue S3.4: and walks out
+2:13.73    voice S3.4 ends
+
+== 2:14.47  card4  (3.0s)
+
+== 2:17.47  ch4  (35.2s)
+2:17.47  SHOT  paint
+2:17.77    VOICE S4.1 starts
+2:20.37    cue S4.1: Just above
+2:21.93    cue S4.1: there are faint
+2:23.73    voice S4.1 ends
+2:24.43    cue S4.2: (paragraph start)
+2:24.43    VOICE S4.2 starts
+2:26.01    cue S4.2: It's lying
+2:29.11    cue S4.2: They've only
+2:30.77    voice S4.2 ends
+2:31.61    cue S4.3: (paragraph start)
+2:31.61    VOICE S4.3 starts
+2:34.05    cue S4.3: is also
+2:36.57    voice S4.3 ends
+2:37.39    cue S4.4: (paragraph start)
+2:37.39    VOICE S4.4 starts
+2:41.79    cue S4.4: The chains
+2:43.53    cue S4.4: he sits up
+2:44.87    cue S4.4: he rubs
+2:45.89    cue S4.4: And he says
+2:48.31    cue S4.4: that pleasure
+2:51.83    voice S4.4 ends
+
+== 2:52.67  card5  (3.0s)  music -> Laniakea
+
+== 2:55.67  ch5  (51.2s)
+2:55.67  SHOT  paint
+2:55.97    VOICE S5.1 starts
+3:01.67    cue S5.1: A musical
+3:02.99    voice S5.1 ends
+3:03.93    cue S5.2: (paragraph start)
+3:03.93    VOICE S5.2 starts
+3:05.17    cue S5.2: And it's
+3:08.13    voice S5.2 ends
+3:09.17    cue S5.3: (paragraph start)
+3:09.17    VOICE S5.3 starts
+3:10.79    voice S5.3 ends
+3:11.61    cue S5.4: (paragraph start)
+3:11.61    VOICE S5.4 starts
+3:13.43    cue S5.4: He's spent
+3:18.85    cue S5.4: Then one
+3:20.55    cue S5.4: what if
+3:23.21    cue S5.4: The music is beautiful
+3:25.93    cue S5.4: and you can't
+3:28.29    cue S5.4: But break
+3:30.05    cue S5.4: and the music is gone
+3:31.23    voice S5.4 ends
+3:32.33    cue S5.5: (paragraph start)
+3:32.33    VOICE S5.5 starts
+3:35.89    voice S5.5 ends
+3:36.63    cue S5.6: (paragraph start)
+3:36.63    VOICE S5.6 starts
+3:38.57    cue S5.6: He takes
+3:41.91    cue S5.6: So that raised
+3:44.73    cue S5.6: He's still
+3:46.03    voice S5.6 ends
+
+== 3:46.90  card6  (3.0s)  music -> Frame-Dragging
+
+== 3:49.90  ch6  (50.7s)
+3:49.90  SHOT  paint
+3:50.20    VOICE S6.1 starts
+3:52.26    cue S6.1: He's just
+3:55.44    cue S6.1: with a hand
+3:56.88    voice S6.1 ends
+3:57.36  SHOT  img
+3:57.56    cue S6.2: (paragraph start)
+3:57.56    VOICE S6.2 starts
+4:00.86    cue S6.2: He had a plan
+4:04.80    cue S6.2: The escape
+4:06.06    voice S6.2 ends
+4:06.54  SHOT  paint
+4:06.74    cue S6.3: (paragraph start)
+4:06.74    VOICE S6.3 starts
+4:08.34    voice S6.3 ends
+4:09.10    cue S6.4: (paragraph start)
+4:09.10    VOICE S6.4 starts
+4:13.60    cue S6.4: He wasn't going
+4:15.64    cue S6.4: because
+4:17.20    cue S6.5: (paragraph start)
+4:17.20    voice S6.4 ends
+4:17.20    VOICE S6.5 starts
+4:20.70    cue S6.5: There's a small
+4:24.10    cue S6.5: Inside it
+4:25.56    voice S6.5 ends
+4:26.40    cue S6.6: (paragraph start)
+4:26.40    VOICE S6.6 starts
+4:29.98    cue S6.6: And the Greek
+4:32.98    cue S6.6: of the Athenians
+4:34.06    voice S6.6 ends
+4:35.10    cue S6.7: (paragraph start)
+4:35.10    VOICE S6.7 starts
+4:37.34    cue S6.7: is sitting on
+4:39.72    voice S6.7 ends
+
+== 4:40.57  card7  (3.0s)  music -> AETHER
+
+== 4:43.57  ch7  (78.4s)
+4:43.57  SHOT  paint
+4:43.87    VOICE S7.1 starts
+4:48.25    cue S7.1: There are people
+4:50.25    voice S7.1 ends
+4:51.29    cue S7.2: (paragraph start)
+4:51.29    VOICE S7.2 starts
+4:53.43    cue S7.2: with a hand
+4:55.15    cue S7.2: Like a last
+4:56.37    voice S7.2 ends
+4:57.37    cue S7.3: (paragraph start)
+4:57.37    VOICE S7.3 starts
+5:02.05    cue S7.3: And here's
+5:04.11    cue S7.3: Under the paint
+5:09.67    cue S7.3: A woman
+5:11.25    cue S7.3: carrying
+5:12.29    cue S7.4: (paragraph start)
+5:12.29    voice S7.3 ends
+5:12.29    VOICE S7.4 starts
+5:13.63    voice S7.4 ends
+5:14.49    cue S7.5: (paragraph start)
+5:14.49    VOICE S7.5 starts
+5:16.61    cue S7.5: and reaching
+5:19.07    voice S7.5 ends
+5:20.01    cue S7.6: (paragraph start)
+5:20.01    VOICE S7.6 starts
+5:21.87    voice S7.6 ends
+5:22.85    cue S7.7: (paragraph start)
+5:22.85    VOICE S7.7 starts
+5:26.41    cue S7.7: But in the book
+5:32.09    cue S7.7: She cries
+5:33.53    cue S7.7: and Socrates asks
+5:36.51    voice S7.7 ends
+5:37.17    cue S7.8: (paragraph start)
+5:37.17    VOICE S7.8 starts
+5:38.91    cue S7.8: and then he covered
+5:40.37  SHOT  img
+5:40.47    cue S7.9: (paragraph start)
+5:40.47    voice S7.8 ends
+5:40.47    VOICE S7.9 starts
+5:43.09    cue S7.9: He took out
+5:45.75    cue S7.9: There was going
+5:48.25  SHOT  paint
+5:50.99    cue S7.9: He painted over
+5:52.13    cue S7.9: and left
+5:53.87    voice S7.9 ends
+5:54.69    cue S7.10: (paragraph start)
+5:54.69    VOICE S7.10 starts
+5:56.23    cue S7.10: No child
+5:57.99    cue S7.10: Every time
+6:01.03    voice S7.10 ends
+
+== 6:01.93  card8  (3.0s)  music -> LEVEL
+
+== 6:04.93  ch8  (100.6s)
+6:04.93  SHOT  paint
+6:05.23    VOICE S8.1 starts
+6:08.05    voice S8.1 ends
+6:08.77    cue S8.2: (paragraph start)
+6:08.77    VOICE S8.2 starts
+6:09.95    voice S8.2 ends
+6:10.87    cue S8.3: (paragraph start)
+6:10.87    VOICE S8.3 starts
+6:13.21    cue S8.3: He was a student
+6:15.59    cue S8.3: and he wrote
+6:17.33    cue S8.3: Most of what
+6:20.39    voice S8.3 ends
+6:21.07    cue S8.4: (paragraph start)
+6:21.07    VOICE S8.4 starts
+6:22.79    voice S8.4 ends
+6:23.57    cue S8.5: (paragraph start)
+6:23.57    VOICE S8.5 starts
+6:25.15    cue S8.5: When Socrates
+6:27.65    cue S8.5: Plato was in
+6:29.97    cue S8.5: David has
+6:32.15    voice S8.5 ends
+6:32.81    cue S8.6: (paragraph start)
+6:32.81    VOICE S8.6 starts
+6:33.43    cue S8.7: (paragraph start)
+6:33.43    voice S8.6 ends
+6:33.43    VOICE S8.7 starts
+6:39.33    cue S8.7: The names
+6:40.97    cue S8.7: one by one
+6:42.85    cue S8.7: Then there's
+6:45.37    cue S8.7: Plato, if
+6:47.89    voice S8.7 ends
+6:48.69    cue S8.8: (paragraph start)
+6:48.69    VOICE S8.8 starts
+6:50.57    cue S8.8: He missed
+6:51.65    voice S8.8 ends
+6:52.35    cue S8.9: (paragraph start)
+6:52.35    VOICE S8.9 starts
+6:55.27    cue S8.9: This doesn't
+6:57.03    voice S8.9 ends
+6:57.83    cue S8.10: (paragraph start)
+6:57.83    VOICE S8.10 starts
+6:59.71    cue S8.10: A scroll
+7:01.65    cue S8.10: A pen
+7:03.05    cue S8.10: An inkwell
+7:03.79    voice S8.10 ends
+7:04.75    cue S8.11: (paragraph start)
+7:04.75    VOICE S8.11 starts
+7:08.05    cue S8.11: The museum
+7:13.67    voice S8.11 ends
+7:14.33    cue S8.12: (paragraph start)
+7:14.33    VOICE S8.12 starts
+7:17.53    cue S8.12: Maybe this
+7:19.55    cue S8.12: An old man
+7:21.61    cue S8.12: and everything
+7:24.15    voice S8.12 ends
+7:25.10  SHOT  paint
+7:25.35    cue S8.13: (paragraph start)
+7:25.35    VOICE S8.13 starts
+7:27.65    cue S8.13: But there's
+7:33.01    cue S8.13: An X-ray
+7:34.17    cue S8.13: a tiny hole
+7:35.81    cue S8.13: just above
+7:38.63    cue S8.13: It's the point
+7:41.51    voice S8.13 ends
+7:42.13    cue S8.14: (paragraph start)
+7:42.13    VOICE S8.14 starts
+7:44.77    voice S8.14 ends
+
+== 7:45.50  card9  (3.0s)  music -> Rapid Unscheduled Disassembly
+
+== 7:48.50  ch9  (72.2s)
+7:48.50  SHOT  paint
+7:48.80    VOICE S9.1 starts
+7:51.62    cue S9.1: there are two
+7:54.42    cue S9.1: L, D
+7:55.04    voice S9.1 ends
+7:55.76    cue S9.2: (paragraph start)
+7:55.76    VOICE S9.2 starts
+7:56.74    voice S9.2 ends
+7:57.92    cue S9.3: (paragraph start)
+7:57.92    VOICE S9.3 starts
+8:01.84    voice S9.3 ends
+8:02.44    cue S9.4: (paragraph start)
+8:02.44    VOICE S9.4 starts
+8:04.78    voice S9.4 ends
+8:05.20  SHOT  img
+8:05.40    cue S9.5: (paragraph start)
+8:05.40    VOICE S9.5 starts
+8:10.30    cue S9.5: France had
+8:11.98  SHOT  img
+8:12.08    cue S9.5: and David was
+8:14.84  SHOT  img
+8:15.04    cue S9.5: The man who had paid
+8:18.40    cue S9.5: Charles-Louis
+8:19.84  SHOT  img
+8:19.94    cue S9.5: was in prison
+8:21.20    cue S9.5: He begged
+8:22.88    voice S9.5 ends
+8:23.62    cue S9.6: (paragraph start)
+8:23.62    VOICE S9.6 starts
+8:24.16  SHOT  img
+8:24.26    cue S9.7: (paragraph start)
+8:24.26    voice S9.6 ends
+8:24.26    VOICE S9.7 starts
+8:28.70    cue S9.7: he went to
+8:29.98    voice S9.7 ends
+8:30.64  SHOT  paint
+8:30.84    cue S9.8: (paragraph start)
+8:30.84    VOICE S9.8 starts
+8:33.54    voice S9.8 ends
+8:34.32  SHOT  img
+8:34.52    cue S9.9: (paragraph start)
+8:34.52    VOICE S9.9 starts
+8:37.04  SHOT  img
+8:37.14    cue S9.9: gave a speech
+8:38.72    cue S9.9: He knew
+8:41.28    cue S9.9: and he said
+8:43.88    cue S9.9: And David is said
+8:47.34    cue S9.9: I will drink
+8:48.80    voice S9.9 ends
+8:49.44    cue S9.10: (paragraph start)
+8:49.44    VOICE S9.10 starts
+8:50.00    voice S9.10 ends
+8:50.82    cue S9.11: (paragraph start)
+8:50.82    VOICE S9.11 starts
+8:51.17  SHOT  img
+8:54.02  SHOT  img
+8:54.12    cue S9.11: David hadn't
+8:56.58  SHOT  img
+8:56.68    cue S9.11: He said that
+8:58.10    voice S9.11 ends
+8:58.70  SHOT  paint
+8:58.90    cue S9.12: (paragraph start)
+8:58.90    VOICE S9.12 starts
+8:59.66    voice S9.12 ends
+
+== 9:00.70  card10  (3.0s)  music -> False Vacuum Decay
+
+== 9:03.70  ch10  (16.7s)
+9:03.70  SHOT  paint
+9:04.00    VOICE S10.1 starts
+9:07.02    cue S10.1: The hand
+9:08.20    cue S10.1: The cup
+9:09.20    cue S10.1: The friend
+9:11.06    voice S10.1 ends
+9:11.90    cue S10.2: (paragraph start)
+9:11.90    VOICE S10.2 starts
+9:14.64    voice S10.2 ends
+9:15.78    cue S10.3: (paragraph start)
+9:15.78    VOICE S10.3 starts
+9:18.66    cue S10.3: Was he right
+9:19.82    voice S10.3 ends
+9:20.60    VOICE S10.4 starts
+9:24.26    voice S10.4 ends
+
+== 9:20.37  end  (20.0s)
+
+TOTAL 9:40.37
+
+WARNINGS
+none

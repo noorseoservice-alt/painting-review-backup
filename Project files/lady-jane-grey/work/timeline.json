@@ -1,0 +1,178 @@
+[
+ {
+  "id": "ch0",
+  "kind": "chapter",
+  "ch": 0,
+  "start": 0.0,
+  "dur": 71.56666666666666,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/0-cold-open.wav",
+  "voice_at": 0.5,
+  "est": false,
+  "f0": 0,
+  "n": 2147
+ },
+ {
+  "id": "title",
+  "kind": "title",
+  "start": 71.56666666666666,
+  "dur": 6.5,
+  "f0": 2147,
+  "n": 195
+ },
+ {
+  "id": "card1",
+  "kind": "card",
+  "ch": 1,
+  "start": 78.06666666666666,
+  "dur": 4.0,
+  "f0": 2342,
+  "n": 120
+ },
+ {
+  "id": "ch1",
+  "kind": "chapter",
+  "ch": 1,
+  "start": 82.06666666666666,
+  "dur": 71.73333333333333,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/1-girl-who-read-plato.wav",
+  "voice_at": 82.56666666666666,
+  "est": false,
+  "f0": 2462,
+  "n": 2152
+ },
+ {
+  "id": "card2",
+  "kind": "card",
+  "ch": 2,
+  "start": 153.8,
+  "dur": 4.0,
+  "f0": 4614,
+  "n": 120
+ },
+ {
+  "id": "ch2",
+  "kind": "chapter",
+  "ch": 2,
+  "start": 157.8,
+  "dur": 80.4,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/2-crown-nobody-asked-for.wav",
+  "voice_at": 158.3,
+  "est": false,
+  "f0": 4734,
+  "n": 2412
+ },
+ {
+  "id": "card3",
+  "kind": "card",
+  "ch": 3,
+  "start": 238.20000000000002,
+  "dur": 4.0,
+  "f0": 7146,
+  "n": 120
+ },
+ {
+  "id": "ch3",
+  "kind": "chapter",
+  "ch": 3,
+  "start": 242.20000000000002,
+  "dur": 62.733333333333334,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/3-nine-days-or-thirteen.wav",
+  "voice_at": 242.70000000000002,
+  "est": false,
+  "f0": 7266,
+  "n": 1882
+ },
+ {
+  "id": "card4",
+  "kind": "card",
+  "ch": 4,
+  "start": 304.93333333333334,
+  "dur": 4.0,
+  "f0": 9148,
+  "n": 120
+ },
+ {
+  "id": "ch4",
+  "kind": "chapter",
+  "ch": 4,
+  "start": 308.93333333333334,
+  "dur": 102.43333333333334,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/4-last-day.wav",
+  "voice_at": 309.43333333333334,
+  "est": false,
+  "f0": 9268,
+  "n": 3073
+ },
+ {
+  "id": "card5",
+  "kind": "card",
+  "ch": 5,
+  "start": 411.3666666666667,
+  "dur": 4.0,
+  "f0": 12341,
+  "n": 120
+ },
+ {
+  "id": "ch5",
+  "kind": "chapter",
+  "ch": 5,
+  "start": 415.3666666666667,
+  "dur": 86.53333333333333,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/5-frenchman-paints-england.wav",
+  "voice_at": 415.8666666666667,
+  "est": false,
+  "f0": 12461,
+  "n": 2596
+ },
+ {
+  "id": "card6",
+  "kind": "card",
+  "ch": 6,
+  "start": 501.9,
+  "dur": 4.0,
+  "f0": 15057,
+  "n": 120
+ },
+ {
+  "id": "ch6",
+  "kind": "chapter",
+  "ch": 6,
+  "start": 505.9,
+  "dur": 121.93333333333334,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/6-what-the-painter-changed.wav",
+  "voice_at": 506.4,
+  "est": false,
+  "f0": 15177,
+  "n": 3658
+ },
+ {
+  "id": "card7",
+  "kind": "card",
+  "ch": 7,
+  "start": 627.8333333333333,
+  "dur": 4.0,
+  "f0": 18835,
+  "n": 120
+ },
+ {
+  "id": "ch7",
+  "kind": "chapter",
+  "ch": 7,
+  "start": 631.8333333333333,
+  "dur": 111.6,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/lady-jane-grey/voiceover/audio/7-lost-and-ending.wav",
+  "voice_at": 632.3333333333333,
+  "est": false,
+  "f0": 18955,
+  "n": 3348
+ },
+ {
+  "id": "end",
+  "kind": "end",
+  "start": 743.4333333333333,
+  "dur": 20.0,
+  "ch7": 111.6,
+  "f0": 22303,
+  "n": 600
+ }
+]

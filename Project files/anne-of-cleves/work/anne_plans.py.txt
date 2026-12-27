@@ -1,0 +1,314 @@
+# points in the painting (fractions of width, height)
+FACE, HEADDRESS, BAND, BROOCH = (.49, .19), (.49, .12), (.485, .105), (.685, .19)
+CROSS, BODICE, HANDS, RINGS, SLEEVE, BLUEBG = (.51, .375), (.5, .50), (.52, .775), (.535, .762), (.86, .50), (.09, .20)
+ANNE_CREDIT = "Portrait of Anne of Cleves, by Hans Holbein the Younger, 1539 (Louvre)"
+KIND = lambda *a, **k: None
+
+
+def plan0(c, dur):
+    """Cold open: the accusation, the simple story, then the question."""
+    s1, s2, s3, s4, s5, s6, s7 = [c(f"S0.{i}") for i in range(1, 8)]
+    sf, nm, wy, so = c("S0.2", "so flattering"), c("S0.2", "he had never met"), c("S0.3", "Anne of Cleves"), c("S0.3", "within days")
+    sh = [(0, "paint", PB([(0, (.49, .30, .95), 0), (s2 - .5, (.49, .20, .70), 3.5), (s3 - .6, (.49, .19, .62), 3.0)]), [
+        CH(s1 + .5, s2 - .4, "Accused of deceiving a king", serif=True, size=60),
+        CH(sf, nm - .3, "A portrait so flattering, the story goes"), CH(nm, s3 - .4, "A bride he had never met"),
+        RING(FACE, .12, wy - .1, so - .3, "Anne of Cleves"), CH(so, s4 - .4, "Within days, the king wanted a way out")])]
+    sh.append((s4 - .3, "paint", PB([(s4 - .3, (.49, .20, .62), 0), (s5, (.49, .17, .52), 4.0)]), [
+        CARD(s4, s5 - .4, [("THE STORY", "sans_bold", 36, WARM, 0), ("A painter lied.", "serif_semi", 96, CREAM, 26), ("A king was fooled.", "serif_semi", 96, CREAM, 8)])]))
+    vd = c("S0.5", "very different")
+    sh.append((s5 - .3, "paint", PB([(s5 - .3, (.49, .17, .52), 0), (vd, (.49, .17, .36), 2.6), (s6 - .3, (.49, .19, .45), 4.0)]), [
+        CH(s5 + .3, s6 - .4, "The surviving evidence tells a different story")]))
+    wi = c("S0.6", "What if")
+    sh.append((s6 - .3, "paint", PB([(s6 - .3, (.49, .19, .45), 0), (wi, (.49, .22, .78), 2.4), (s7 - .3, (.5, .30, 1.0), 4.0)]), [
+        CH(s6 + .2, wi - .3, "A question that could change everything", serif=True, size=56),
+        CARD(wi, s7 - .4, [("A QUESTION", "sans_bold", 36, WARM, 0), ("Was this the painting", "serif_semi", 88, CREAM, 26), ("Henry saw?", "serif_semi", 88, CREAM, 8)])]))
+    sh.append((s7 - .3, "paint", PB([(s7 - .3, (.5, .30, 1.0), 0), (dur - .6, (.5, .58, 1.0), 9.0)]), [
+        CH(s7 + .3, dur + 1.0, "We start with a widower", serif=True, size=60)]))
+    return sh
+
+
+def plan1(c, dur):
+    """A widower and a map: Jane Seymour, the alliance, Cromwell, the Cleves sisters."""
+    s1, s2, s3, s4, s5, s6 = [c(f"S1.{i}") for i in range(1, 7)]
+    dj, sn = c("S1.1", "died in October"), c("S1.1", "the son he had wanted")
+    sh = [(0, "img", CB("jane_seymour", s2 - .0 + .3, .30, .86, 21), [
+        CREDIT(.4, s2 - .4, "Jane Seymour, by Hans Holbein the Younger, 1536-37 (Kunsthistorisches Museum, Vienna)"),
+        CH(s1 + .3, dj - .3, "Henry VIII had already had three wives", x=W * .70, y=H * .50),
+        SIDE(dj, sn - .3, [RW("October 1537"), RS("Jane Seymour dies", 46, 22)]),
+        SIDE(sn, s2 - .4, [RW("Less than two weeks"), RS("after giving Henry his son", 46, 22)])])]
+    wn, ng = c("S1.2", "He needed an ally"), s3
+    sh.append((s2 - .3, "img", CB("henry_viii_1540", s3 - s2 + .3, .30, .86, 22), [
+        CREDIT(s2 + .2, s3 - .4, "Henry VIII, replica after Holbein (Palazzo Barberini, Rome)"),
+        CH(s2 + .3, wn - .3, "1539: Henry did not only need a wife", x=W * .70, y=H * .50),
+        SIDE(wn, s3 - .4, [RW("He needed an ally", 90)])]))
+    bk, fe, jn = c("S1.3", "Henry had broken"), c("S1.3", "he feared"), c("S1.3", "might join forces")
+    s4c = s4
+    sh.append((s3 - .3, "dia", D.nodes_base({
+        "eng": (.22, .50, "ENGLAND", "Henry VIII, broken with Rome", s3 + .4), "fra": (.76, .27, "FRANCE", "Catholic", fe),
+        "emp": (.76, .73, "THE EMPEROR", "Holy Roman Empire", fe + .8)},
+        [("fra", "emp", jn, "might join forces", True), ("fra", "eng", jn + 1.2, None, False), ("emp", "eng", jn + 1.6, None, False)]), [
+        CH(s3 + .2, bk - .3, "Because England felt alone", y=BOT), CH(bk, fe - .3, "Henry had broken with Rome", y=BOT),
+        CH(fe, s4 - .4, "He feared France and the Emperor", y=BOT)]))
+    cr, gp, lu = c("S1.4", "looked to the German"), c("S1.4", "And one family"), c("S1.4", "somewhere between")
+    sh.append((s4 - .3, "img", CB("cromwell", s5 - s4 + .3, .30, .86, 23), [
+        CREDIT(s4 + .2, s5 - .4, "Thomas Cromwell, after Hans Holbein the Younger, 16th century"),
+        CH(s4 + .3, lu - .3, "Thomas Cromwell looks to the German Protestants", x=W * .70, y=H * .50),
+        SIDE(gp, s5 - .4, [RW("The rulers of Cleves"), RS("a duchy in what is now", 44, 22), RS("western Germany", 44, 6)]),
+        ]))
+    sb, mt = c("S1.5", "two unmarried sisters"), c("S1.5", "Cromwell pushed")
+    sh.append((s5 - .3, "dia", D.nodes_base({
+        "duke": (.50, .27, "DUKE WILLIAM", "of Cleves", s5 + .3), "anne": (.28, .72, "ANNE", "Cromwell’s choice", sb + .3), "amalia": (.72, .72, "AMALIA", "her sister", sb + 1.0)},
+        [("duke", "anne", sb + .6, None, False), ("duke", "amalia", sb + 1.2, None, False)]), [
+        CH(s5 + .2, sb - .3, "Two unmarried sisters, Anne and Amalia", y=BOT), CH(mt, s6 - .4, "Cromwell pushed for a match with Anne", y=BOT)]))
+    ph, ap = c("S1.6", "There were no photographs"), c("S1.6", "There was only a painter")
+    sh.append((s6 - .3, "paint", PB([(s6 - .3, (.49, .20, .62), 0), (ap, (.49, .20, .52), 3.0), (dur - .3, (.49, .19, .45), 5.0)]), [
+        CH(s6 + .2, ph - .3, "But Henry had never seen her"), CH(ph, ap - .3, "No photographs"), CH(ap, dur + 1.0, "Only a painter", serif=True, size=64)]))
+    return sh
+
+
+def plan2(c, dur):
+    """The painter goes to Düren: Holbein, Chamberlain, Wotton's letter, the treaty."""
+    s1, s2, s3, s4, s5, s6 = [c(f"S2.{i}") for i in range(1, 7)]
+    am = c("S2.1", "The Ambassadors")
+    sh = [(0, "img", CB("holbein_self", am - 0 + .3, .30, .86, 24), [
+        CREDIT(.4, am - .4, "Hans Holbein the Younger, self-portrait (drawing), c. 1542-43"),
+        CH(s1 + .3, am - .3, "Hans Holbein", x=W * .70, y=H * .50, serif=True, size=72)])]
+    sh.append((am - .3, "img", CB("ambassadors", s2 - am + .3, .5, .80, 25), [
+        CREDIT(am, s2 - .4, "The Ambassadors, by Hans Holbein the Younger, 1533 (National Gallery, London)"),
+        CH(am + .1, s2 - .4, "He painted The Ambassadors", y=BOT)]))
+    kg, bp, nt, ch_, fl, hon = c("S2.2", "By now he worked"), c("S2.2", "He asked for a portrait"), c("S2.2", "did not fully trust"), c("S2.2", "Arthur Chamberlain"), c("S2.2", "feared that pictures"), c("S2.2", "So he sent his own")
+    sh.append((s2 - .3, "paint", PB([(s2 - .3, (.49, .20, .62), 0), (bp, (.49, .24, .78), 4.0), (hon, (.49, .19, .52), 3.0)]), [
+        CH(kg, bp - .3, "By now, the king’s own painter"), CH(bp, ch_ - .3, "Henry asked for a portrait, but did not fully trust one"),
+        CARD(ch_, fl - .2, [("ARTHUR CHAMBERLAIN, 1913", "sans_bold", 36, WARM, 0), ("Holbein’s biographer,", "serif_semi", 72, CREAM, 24), ("writing from the state papers", "serif_semi", 72, CREAM, 8)]),
+        CH(fl, hon - .3, "Henry feared that pictures might flatter"), CH(hon, s3 - .4, "So he sent his own painter for an honest likeness")]))
+    # S2.3 - S2.6 : the 1539 timeline, Wotton's quote, head-dresses, the treaty
+    hv, ea, qt = c("S2.3", "Holbein went to"), c("S2.3", "wrote to the king"), c("S2.3", "Your Grace")
+    TK = [(v, ("Aug 1539" if v == 0 else "Sep" if v == 31 else "Oct" if v == 61 else None), v in (0, 31, 61)) for v in range(0, 71, 10)] + [(31, "Sep", True), (61, "Oct", True)]
+    TK = sorted(set(TK))
+    ev = [(hv, 4, "Summer 1539", "Holbein paints Anne in Düren", 0, "c"), (ea, 10, "11 August 1539", "Wotton writes to the king", 1, "c")]
+    sh.append((s3 - .3, "dia", D.tl_base(0, 70, TK, ev), [
+        CH(s3 + .2, hv - .3, "Summer 1539: Holbein goes to Düren", y=BOT), CH(c("S2.3", "to paint Anne"), ea - .3, "To paint Anne and her sister Amalia", y=BOT)]))
+    sh.append((qt - .3, "paint", PB([(qt - .3, (.49, .20, .62), 0), (s4 - .3, (.49, .19, .55), 5.0)]), [
+        CARD(qt, s4 - .6, [("WOTTON, TO HENRY VIII, 11 AUGUST 1539", "sans_bold", 34, WARM, 0), ("“hath expressed their images", "serif_semi", 76, CREAM, 24), ("very lively”", "serif_semi", 76, CREAM, 8), ("spelling modernized", "sans_demi", 36, SUB, 24)])]))
+    lf, nd, hc = c("S2.4", "lively\" meant"), c("S2.4", "Wotton also described"), c("S2.4", "She knew no French")
+    sh.append((s4 - .3, "paint", PB([(s4 - .3, (.49, .19, .55), 0), (nd, (.49, .22, .62), 3.0), (hc, (.5, .50, .85), 3.5)]), [
+        CH(s4 + .1, nd - .3, "“Lively” meant lifelike", y=BOT, serif=True, size=60),
+        CH(nd, c("S2.4", "spent her time") - .3, "Raised close to her mother", y=BOT), CH(c("S2.4", "spent her time"), hc - .3, "A needle was her main pastime", y=BOT),
+        CH(hc, s5 - .4, "No French, no Latin, no music", y=BOT)]))
+    ad, hd2, rk = c("S2.5", "one more thing"), c("S2.5", "head-dresses"), c("S2.5", "remarkably cautious")
+    sh.append((s5 - .3, "paint", PB([(s5 - .3, (.49, .20, .62), 0), (hd2 - .2, (.49, .12, .52), 2.0), (rk, (.49, .19, .62), 3.0)]), [
+        CH(s5 + .1, hd2 - .3, "But Wotton admitted one more thing"), RING(HEADDRESS, .17, hd2, rk - .3, "Head-dresses hid their looks"),
+        CH(rk, s6 - .4, "Chamberlain: a “remarkably cautious” report")]))
+    ln, tr = c("S2.6", "He did not promise"), c("S2.6", "On the fourth of October")
+    sh.append((s6 - .3, "paint", PB([(s6 - .3, (.49, .19, .62), 0), (tr, (.5, .35, .85), 3.5)]), [
+        CH(s6 + .1, ln - .3, "Wotton called the portraits lifelike"), CH(ln, tr - .3, "He did not promise a beauty"),
+        FOCUS(tr + .2, dur - .5, "4 Oct 1539", "The marriage treaty is signed", 130)]))
+    return sh
+
+
+def plan3(c, dur):
+    """Reading the portrait: what is visible, what the Louvre says, what we cannot tell."""
+    s1, s2, s3, s4, s5 = [c(f"S3.{i}") for i in range(1, 6)]
+    fc, gn, bl, ls = c("S3.1", "Anne stands facing"), c("S3.1", "in a red velvet gown"), c("S3.1", "set against a flat"), c("S3.1", "a little less than")
+    sh = [(0, "img", CB("anne_painting", gn - 0 + .3, .30, .88, 26), [
+        CREDIT(.4, gn - .4, ANNE_CREDIT), CH(s1 + .3, gn - .3, "Facing us, hands folded", x=W * .70, y=H * .50)])]
+    sh.append((gn - .3, "paint", PB([(gn - .3, (.5, .52, .95), 0), (bl - .4, (.14, .52, .60), 2.8), (ls - .3, (.15, .20, .60), 2.2)]), [
+        RING(SLEEVE if False else (.14, .60), .12, gn + .2, bl - .5, "Red velvet, gold, pearls"),
+        RING(BLUEBG, .10, bl, ls - .3, "Flat blue background"), CH(ls, s2 - .4, "A little less than life-size", y=BOT)]))
+    so, sf, tl_ = c("S3.2", "solemn expression"), c("S3.2", "stony-faced"), c("S3.2", "that restraint alone")
+    sh.append((s2 - .3, "paint", PB([(s2 - .3, (.49, .19, .62), 0), (so, (.49, .20, .42), 2.4)]), [
+        RING(FACE, .115, so - .2, sf - .3, "Solemn, formal pose"), CH(sf, tl_ - .3, "The Louvre: “stony-faced”"),
+        CARD(tl_, s3 - .4, [("DID HOLBEIN IDEALIZE HER?", "sans_bold", 36, WARM, 0), ("That restraint alone", "serif_semi", 84, CREAM, 26), ("cannot tell us", "serif_semi", 84, CREAM, 8)])]))
+    hb, mo, br = c("S3.3", "On her headband"), c("S3.3", "a motto the Louvre"), c("S3.3", "a small brooch")
+    sh.append((s3 - .3, "paint", PB([(s3 - .3, (.49, .20, .62), 0), (hb - .2, (.49, .11, .46), 2.2), (br - .3, (.62, .15, .42), 2.0)]), [
+        CH(s3 + .1, hb - .3, "What the picture does say: marriage", serif=True, size=58), RING(BAND, .09, hb, br - .4, "“A bon fine”"),
+        CH(mo, br - .3, "A motto often found on bridal clothing (Louvre)", y=BOT, size=44), RING(BROOCH, .075, br, s4 - .3, "A couple facing each other")]))
+    sh.append((s4 - .3, "paint", PB([(s4 - .3, (.62, .15, .46), 0), (s5 - .3, (.5, .22, .85), 3.5)]), [
+        CARD(s4 + .1, s5 - .4, [("THE LOUVRE", "sans_bold", 36, WARM, 0), ("All these details allude", "serif_semi", 78, CREAM, 24), ("to the marriage of Anne and Henry", "serif_semi", 78, CREAM, 8)])]))
+    fa, wd = c("S3.5", "It shows a face"), c("S3.5", "it announces a wedding")
+    sh.append((s5 - .3, "paint", PB([(s5 - .3, (.5, .22, .85), 0), (fa, (.49, .19, .55), 2.0), (wd, (.5, .45, 1.0), 3.0)]), [
+        CH(s5 + .1, fa - .3, "Two jobs at once", serif=True, size=62), ROW([(fa, "It shows a face"), (wd, "It announces a wedding")], dur + 1.0)]))
+    return sh
+
+
+def plan4(c, dur):
+    """Rochester, 1 January 1540: Wriothesley's account, the later testimony, the wedding."""
+    s1, s2, s3, s4, s5, s6, s7, s8 = [c(f"S4.{i}") for i in range(1, 9)]
+    sea, nw = c("S4.1", "crossed the sea"), c("S4.1", "a court and a language")
+    TK = [(v, f"{v} Jan" if v in (1, 6) else None, v in (1, 6)) for v in range(0, 10)]
+    ny = c("S4.2", "On New Year's Day")
+    sh = [(0, "dia", D.tl_base(0, 9, TK, [(ny, 1, "1 January 1540", "Rochester: Henry surprises Anne", 0, "c")]), [
+        CH(s1 + .2, nw - .3, "Anne crosses the sea, in winter", y=BOT), CH(nw, s2 - .3, "A court and a language that were new to her", y=BOT),
+        CH(s2 + .1, ny - .3, "Henry could not wait", y=BOT)])]
+    dg, bb, wr = c("S4.3", "came in disguise"), c("S4.3", "Anne was at a window"), c("S4.3", "who lived through it")
+    sh.append((s3 - .3, "paint", PB([(s3 - .3, (.5, .50, .95), 0), (bb, (.15, .58, .55), 3.5)]), [
+        CARD(wr, dg - .3, [("WRIOTHESLEY’S CHRONICLE", "sans_bold", 36, WARM, 0), ("The king, with five men", "serif_semi", 76, CREAM, 24), ("of his privy chamber", "serif_semi", 76, CREAM, 8)]),
+        ROW([(dg, "In disguise"), (c("S4.3", "marbled cloaks"), "Marbled cloaks and hoods"), (bb, "Anne at a window")], s4 - .4, y=BOT),
+        CH(c("S4.3", "a bull-baiting"), s4 - .4, "Watching a bull-baiting", y=BOT - s(100))]))
+    ks, gf, ab, tk = c("S4.4", "embraced her"), c("S4.4", "showed her a New Year"), c("S4.4", "abashed"), c("S4.4", "She thanked him")
+    pv = c("S4.4", "put on a coat")
+    sh.append((s4 - .3, "paint", PB([(s4 - .3, (.15, .58, .55), 0), (ab, (.49, .20, .55), 3.0), (pv, (.5, .55, .9), 3.0)]), [
+        CH(s4 + .1, gf - .3, "The king embraced her and kissed her"), CH(gf, ab - .3, "He gave her a New Year’s gift"),
+        CH(ab, tk - .3, "“abashed, not knowing who it was”", serif=True, size=56), CH(tk, pv - .3, "She thanked him, and kept looking out of the window"),
+        CH(pv, s5 - .4, "Henry returned in purple velvet")]))
+    lv = c("S4.5", "talked together")
+    sh.append((s5 - .3, "paint", PB([(s5 - .3, (.5, .55, .9), 0), (lv, (.5, .30, .85), 3.0)]), [
+        CH(s5 + .1, lv - .3, "In Wriothesley’s account, it ends well"), CH(lv, s6 - .4, "“talked together lovingly”", serif=True, size=60)]))
+    ds, hq = c("S4.6", "Witnesses at the divorce"), c("S4.6", "He told Cromwell")
+    sh.append((s6 - .3, "img", CB("cromwell", s7 - s6 + .3, .30, .86, 27), [
+        CREDIT(s6 + .1, s7 - .4, "Thomas Cromwell, after Hans Holbein the Younger, 16th century"),
+        CH(s6 + .2, ds - .3, "But the later testimony tells a different story", x=W * .70, y=H * .30, size=44),
+        SIDE(ds, hq - .3, [RW("Divorce hearing, 1540"), RS("Witnesses said Henry", 46, 22), RS("was disappointed", 46, 6)], cy=.45),
+        SIDE(hq, s7 - .4, [RW("Henry, to Cromwell", 70), RS("“If I had known as much before", 42, 22), RS("as I know now, she should never", 42, 6), RS("have come into the realm.", 42, 6), RS("But what remedy?”", 42, 6)], cy=.47)]))
+    sh.append((s7 - .3, "paint", PB([(s7 - .3, (.49, .19, .62), 0), (s8 - .3, (.49, .19, .50), 3.0)]), [
+        CH(s7 + .1, s8 - .3, "And yet he went ahead.", serif=True, size=72)]))
+    wd, cr, rg = c("S4.8", "On the sixth of January"), c("S4.8", "Archbishop Cranmer"), c("S4.8", "The words engraved")
+    sh.append((s8 - .3, "dia", D.tl_base(0, 9, TK, [(-9, 1, "1 January 1540", "Rochester: Henry surprises Anne", 1, "c"), (wd + .2, 6, "6 January 1540", "The wedding, at Greenwich", 0, "c")], [(wd + .8, 1, 6, "5 days later", 0)]), [
+        CH(s8 + .1, wd - .3, "Henry went ahead", y=BOT)]))
+    sh.append((cr - .3, "img", CB("cranmer", rg - cr + .3, .30, .86, 28), [
+        CREDIT(cr, rg - .3, "Thomas Cranmer, by Gerlach Flicke, 1545 (National Portrait Gallery)"),
+        CH(cr + .1, rg - .3, "Archbishop Cranmer officiated", x=W * .70, y=H * .50)]))
+    sh.append((rg - .3, "paint", PB([(rg - .3, (.52, .75, .6), 0), (dur - .3, (.535, .762, .42), 4.0)]), [
+        CARD(rg + .3, dur + 1.0, [("HER WEDDING RING", "sans_bold", 36, WARM, 0), ("“God send me well to keep”", "serif_semi", 84, CREAM, 26)])]))
+    return sh
+
+
+def plan5(c, dur):
+    """Who tricked whom: Henry's own words, Chamberlain, the looks, Burnet's book, Cromwell, the open question."""
+    s = [c(f"S5.{i}") for i in range(1, 11)]
+    sh = [(0, "paint", PB([(0, (.49, .20, .62), 0), (s[1] - .6, (.49, .19, .5), 5.0)]), [
+        CH(s[0] + .2, c("S5.1", "Start with") - .3, "Was the portrait a lie?", serif=True, size=72), CH(c("S5.1", "Start with"), s[1] - .4, "Start with Henry’s own words")])]
+    ru, br, cm = c("S5.2", "To Admiral Russell"), c("S5.2", "To Sir Anthony"), c("S5.2", "And to Cromwell")
+    sh.append((s[1] - .3, "img", CB("henry_viii_1540", s[2] - s[1] + .3, .30, .86, 29), [
+        CREDIT(s[1] + .1, s[2] - .4, "Henry VIII, replica after Holbein (Palazzo Barberini, Rome)"),
+        SIDE(ru, br - .3, [RW("To Admiral Russell", 66), RS("“I see no such thing in her", 42, 20), RS("as hath been showed me of her,", 42, 6), RS("and am ashamed that men hath", 42, 6), RS("praised her as they have done,", 42, 6), RS("and I like her not.”", 42, 6)], cy=.47),
+        SIDE(br, cm - .3, [RW("To Sir Anthony Browne", 66), RS("“I marvel that wise men", 42, 20), RS("would make such report.”", 42, 6)], cy=.47),
+        SIDE(cm, s[2] - .4, [RW("To Cromwell", 66), RS("“Nothing so well as", 42, 20), RS("she was spoken of.”", 42, 6)], cy=.47)]))
+    nb, rp, np_ = c("S5.3", "Men. Reports"), c("S5.3", "Reports"), c("S5.3", "made no mention")
+    sh.append((s[2] - .3, "paint", PB([(s[2] - .3, (.49, .19, .6), 0), (np_, (.49, .20, .5), 5.0)]), [
+        CH(s[2] + .1, nb - .3, "Notice who he blames"), ROW([(nb, "Men"), (rp, "Reports")], np_ - .4, y=BOT),
+        CH(np_, s[3] - .4, "Chamberlain: no mention of portraits", y=BOT)]))
+    sh.append((s[3] - .3, "paint", PB([(s[3] - .3, (.49, .20, .55), 0), (s[4] - .3, (.5, .35, .8), 4.0)]), [
+        CH(s[3] + .1, c("S5.4", "He went on being paid") + 0.0, "And Holbein?", serif=True, size=64), CH(c("S5.4", "He went on being paid"), c("S5.4", "Chamberlain concludes") - .3, "He went on being paid"),
+        CH(c("S5.4", "Chamberlain concludes"), s[4] - .4, "Chamberlain: the painter suffered no disgrace")]))
+    rs, nf, mr_, mb, hs = c("S5.5", "Admiral Russell said"), c("S5.5", "not fair"), c("S5.5", "Charles de Marillac"), c("S5.5", "of middling beauty"), c("S5.5", "Historians disagree")
+    sh.append((s[4] - .3, "paint", PB([(s[4] - .3, (.5, .35, .8), 0), (mr_, (.49, .19, .6), 3.0), (hs, (.5, .45, .95), 3.0)]), [
+        CH(s[4] + .1, rs - .3, "What about her looks? The reports were mixed", y=BOT, size=46), CH(rs, mr_ - .3, "Admiral Russell: not fair, but brown in complexion", y=BOT, size=44),
+        CH(mr_, mb - .3, "French ambassador Marillac, secondhand", y=BOT), CH(mb, hs - .3, "“of middling beauty”", y=BOT, serif=True, size=60),
+        CH(hs, s[5] - .4, "How much was looks, how much was language and manners?", y=BOT, size=42)]))
+    sh.append((s[5] - .3, "paint", PB([(s[5] - .3, (.49, .19, .55), 0), (s[6] - .3, (.49, .19, .62), 5.0)]), [
+        STRIKE(s[5] + .2, c("S5.6", "So where did") - .3, "Holbein deliberately deceived the king", c("S5.6", "does not establish") + .6, "Not established by the surviving evidence"),
+        CH(c("S5.6", "So where did"), s[6] - .4, "So where did the lying-painter story come from?")]))
+    bn, hr, fm = c("S5.7", "Bishop Gilbert Burnet"), c("S5.7", "published in sixteen"), c("S5.7", "common compliment")
+    TK = [(v, str(v) if v in (1540, 1600, 1679) else None, v in (1540, 1600, 1679)) for v in range(1540, 1690, 20)] + [(1679, "1679", True)]
+    sh.append((s[6] - .3, "dia", D.tl_base(1530, 1690, sorted(set(TK)), [(s[6] + .6, 1540, "1540", "The marriage", 0, "r"), (hr + .2, 1679, "1679", "Burnet’s History of the Reformation", 0, "r")], [(hr + .8, 1540, 1679, "139 years later", 0)]), [
+        CH(s[6] + .1, bn - .3, "A book from more than a century later", y=BOT)]))
+    sh.append((fm - .6, "paint", PB([(fm - .6, (.49, .19, .62), 0), (s[7] - .3, (.49, .20, .55), 5.0)]), [
+        CARD(fm - .3, c("S5.7", "The king, Burnet") - .2, [("BISHOP BURNET, 1679", "sans_bold", 36, WARM, 0), ("Holbein gave her “the common compliment", "serif_semi", 64, CREAM, 24), ("of his art somewhat too liberally”", "serif_semi", 64, CREAM, 8)]),
+        CH(c("S5.7", "The king, Burnet"), c("S5.7", "Flanders mare") - .3, "The king liked the picture better than the original", y=BOT, size=44),
+        FOCUS(c("S5.7", "Flanders mare") - .2, s[7] - .4, "“Flanders mare”", "A nickname from Burnet’s book", 120)]))
+    wl, nm_ = c("S5.8", "Horace Walpole"), c("S5.8", "But the nickname")
+    sh.append((s[7] - .3, "paint", PB([(s[7] - .3, (.49, .20, .55), 0), (s[8] - .3, (.49, .19, .62), 5.0)]), [
+        CH(s[7] + .1, nm_ - .3, "Later writers, like Horace Walpole, made it more dramatic"), CH(nm_, s[8] - .4, "The nickname comes from that book, not from Henry’s time", y=BOT, size=44)]))
+    sh.append((s[8] - .3, "img", CB("cromwell", s[9] - s[8] + .3, .30, .86, 30), [
+        CREDIT(s[8] + .1, s[9] - .4, "Thomas Cromwell, after Hans Holbein the Younger, 16th century"),
+        CH(s[8] + .2, s[9] - .4, "If the marriage damaged anyone’s position: Cromwell’s", x=W * .70, y=H * .50, size=44)]))
+    sh.append((s[9] - .3, "paint", PB([(s[9] - .3, (.5, .30, .95), 0), (dur - .3, (.49, .19, .6), 5.0)]), [
+        CARD(s[9] + .2, dur + 1.0, [("STILL OPEN", "sans_bold", 36, WARM, 0), ("Was the Louvre portrait", "serif_semi", 84, CREAM, 26), ("the one Henry saw?", "serif_semi", 84, CREAM, 8)])]))
+    return sh
+
+
+def plan6(c, dur):
+    """The unraveling: why it faded, six months, June and July 1540, the settlement, Cromwell."""
+    s = [c(f"S6.{i}") for i in range(1, 7)]
+    sh = [(0, "paint", PB([(0, (.49, .22, .7), 0), (s[1], (.49, .30, .85), 3.0)]), [CH(s[0] + .2, s[1] - .4, "What happened to the marriage?", serif=True, size=66)])]
+    fd, lu = c("S6.2", "was fading"), c("S6.2", "looked less useful")
+    sh.append((s[1] - .3, "dia", D.nodes_base({
+        "eng": (.22, .50, "ENGLAND", "the alliance with Cleves", s[1] + .3), "fra": (.76, .27, "FRANCE", "not uniting against England", fd - .5),
+        "emp": (.76, .73, "THE EMPEROR", "not uniting against England", fd + .2)},
+        [("fra", "emp", fd + .6, "no longer a threat", True)]), [
+        CH(s[1] + .1, fd - .3, "By spring 1540, the reason was fading", y=BOT), CH(fd, s[2] - .4, "The Cleves alliance looked less useful", y=BOT)]))
+    sx, ar = c("S6.3", "only six months"), c("S6.3", "Anne's response")
+    sh.append((s[2] - .3, "paint", PB([(s[2] - .3, (.5, .30, .85), 0), (ar, (.49, .20, .6), 3.0)]), [
+        FOCUS(sx - .2, ar - .4, "6 months", "The marriage lasted", 150), CH(ar, s[3] - .4, "But Anne’s response helped secure a different future")]))
+    jn, jl, nc, bt = c("S6.4", "In June"), c("S6.4", "In July"), c("S6.4", "never consummated"), c("S6.4", "earlier betrothal")
+    cs, ak = c("S6.6", "arrested in June"), c("S6.6", "beheaded")
+    TK = [(0, "June 1540", True), (30, "July", True), (61, None, True)] + [(v, None, False) for v in range(5, 61, 5) if v != 30]
+    sh.append((s[3] - .3, "dia", D.tl_base(0, 61, TK, [(cs + .2, 9, "10 June", "Cromwell is arrested", 0, "r"), (ak + .2, 57, "28 July 1540", "Cromwell is beheaded", 0, "r")],
+                                           [(jn, 0, 30, "June: Anne told to leave the court", 0), (jl, 30, 61, "July: the marriage is annulled", 1)]), [
+        CH(nc, bt - .3, "Never consummated", y=BOT - s(60)), CH(bt, s[4] - .4, "And an earlier betrothal, to the heir of Lorraine", y=BOT - s(60), size=44)]))
+    sh.append((s[4] - .3, "paint", PB([(s[4] - .3, (.5, .65, .9), 0), (s[5] - .3, (.5, .72, .8), 4.0)]), [
+        CARD(s[4] + .2, s[5] - .4, [("HER SETTLEMENT", "sans_bold", 36, WARM, 0), ("Lands and houses,", "serif_semi", 84, CREAM, 26), ("including Hever Castle", "serif_semi", 84, CREAM, 8), ("once the Boleyn family home", "sans_demi", 44, WARM, 22)])]))
+    sh.append((s[5] - .3, "dia", D.tl_base(0, 61, TK, [(-9, 9, "10 June", "Cromwell is arrested", 0, "r"), (-8, 57, "28 July 1540", "Cromwell is beheaded", 0, "r")], []), [
+        CH(s[5] + .1, cs - .3, "Cromwell was less lucky", y=BOT)]))
+    return sh
+
+
+def plan7(c, dur):
+    """The painting itself: layers, the sketch question, the restoration, the lecture, what is unknown."""
+    s = [c(f"S7.{i}") for i in range(1, 9)]
+    sh = [(0, "paint", PB([(0, (.5, .45, .95), 0), (s[1], (.5, .55, .8), 3.0)]), [CH(s[0] + .2, s[1] - .4, "What is it, exactly?", serif=True, size=66)])]
+    ov, vl, cv = c("S7.2", "Oil paint on vellum"), c("S7.2", "a fine animal skin"), c("S7.2", "glued to canvas")
+    ht, sd, ch_ = c("S7.2", "Vellum is light"), c("S7.2", "so it was long assumed"), c("S7.2", "Even Chamberlain")
+    sh.append((s[1] - .3, "dia", D.layers_base(ov, vl, cv), [
+        CH(ht, sd - .3, "Light and easy to carry", y=BOT), CH(sd, ch_ - .3, "So: painted at Düren, then sent to Henry?", y=BOT),
+        CH(ch_, s[2] - .4, "Even Chamberlain, in 1913, thought so", y=BOT)]))
+    lv, sk = c("S7.3", "the Louvre says"), c("S7.3", "painted from a sketch")
+    sh.append((s[2] - .3, "dia", D.nodes_base({
+        "dur": (.24, .45, "DÜREN", "summer 1539: the sketch?", s[2] + .4), "lon": (.76, .45, "LONDON", "Holbein’s workshop", sk - .6)},
+        [("dur", "lon", sk, "painted from a sketch", False)]), [
+        CH(s[2] + .1, lv - .3, "But the Louvre says…", y=BOT), CH(lv, s[3] - .4, "Probably painted in London, from a sketch", y=BOT)]))
+    rs, vr, cl = c("S7.4", "decided to restore"), c("S7.4", "The old varnish"), c("S7.4", "cleaned it")
+    sh.append((s[3] - .3, "paint", PB([(s[3] - .3, (.5, .30, .95), 0), (vr, (.5, .45, .9), 3.0), (cl, (.49, .20, .55), 3.0)]), [
+        K.VARNISH(vr - .2, cl, c("S7.4", "the colors came back")), CH(rs - .0, vr - .3, "2021: the Louvre decides to restore it", y=BOT),
+        CH(vr, cl - .3, "The old varnish had darkened and yellowed", y=BOT), CH(cl, s[4] - .4, "Cleaned: the colors came back", y=BOT)]))
+    rv, jn, en, mg = c("S7.5", "revealed details"), c("S7.5", "In June twenty"), c("S7.5", "an engagement portrait"), c("S7.5", "a marriage portrait")
+    TK = [(v, str(v) if v in (2021, 2023, 2025) else None, v in (2021, 2023, 2025)) for v in range(2020, 2027)]
+    sh.append((s[4] - .3, "dia", D.tl_base(2020, 2026.5, TK, [(s[4] + .5, 2021, "2021", "The decision to restore", 0, "c"), (jn + .2, 2025.45, "June 2025", "A Louvre lecture", 0, "r")], []), [
+        CH(rv, jn - .3, "The restoration raised questions", y=BOT), CH(jn, en - .3, "A curator asks: engagement portrait or marriage portrait?", y=BOT, size=44)]))
+    sh.append((en - .3, "paint", PB([(en - .3, (.49, .19, .6), 0), (s[5] - .3, (.5, .30, .8), 4.0)]), [
+        CARD(en, mg - .1, [("AN ENGAGEMENT PORTRAIT", "sans_bold", 36, WARM, 0), ("Painted at Düren", "serif_semi", 96, CREAM, 26)]),
+        CARD(mg, s[5] - .2, [("OR A MARRIAGE PORTRAIT", "sans_bold", 36, WARM, 0), ("Made in England", "serif_semi", 96, CREAM, 26)])]))
+    op, ar_, lx = c("S7.6", "leaves that question open"), c("S7.6", "Earl of Arundel"), c("S7.6", "Louis the Fourteenth")
+    sh.append((s[5] - .3, "paint", PB([(s[5] - .3, (.5, .30, .8), 0), (ar_, (.5, .55, .9), 4.0)]), [
+        CH(s[5] + .1, op - .3, "What did the Louvre conclude?", serif=True, size=60), CH(op, ar_ - .3, "Its published discussion leaves the question open"),
+        CH(ar_, lx + 1.5, "Chamberlain: its history is unknown before the Earl of Arundel", size=44), CH(lx, s[6] - .4, "Later, King Louis XIV", y=BOT - s(110))]))
+    sh.append((s[6] - .3, "paint", PB([(s[6] - .3, (.5, .55, .9), 0), (s[7] - .3, (.49, .19, .55), 4.0)]), [
+        FOCUS(s[6] + .3, s[7] - .5, "May not be", "the one the king saw", 130)]))
+    sk2, nb = c("S7.8", "A sketch, or another"), c("S7.8", "nobody knows")
+    sh.append((s[7] - .3, "paint", PB([(s[7] - .3, (.49, .19, .55), 0), (nb, (.5, .35, .85), 4.0), (dur - .3, (.5, .45, 1.0), 5.0)]), [
+        CH(sk2, nb - .3, "A sketch, or another version, could be what Henry saw"), CH(nb, dur + 1.0, "As far as our sources go, nobody knows", serif=True, size=56)]))
+    return sh
+
+
+def plan8(c, dur):
+    """The wife who walked away: 1540 to 1557."""
+    s = [c(f"S8.{i}") for i in range(1, 5)]
+    TK = [(v, str(v) if v in (1540, 1545, 1550, 1555) else None, v in (1540, 1545, 1550, 1555)) for v in range(1540, 1559)]
+    ou, di = c("S8.2", "She outlived Henry"), c("S8.2", "She died in July")
+    sh = [(0, "dia", D.tl_base(1538, 1559, TK, [(s[0] + .5, 1540, "1540", "The marriage ends", 0, "c"), (di + .2, 1557, "July 1557", "Anne dies at Chelsea Old Manor", 0, "r")], [(s[0] + 1.5, 1540, 1557, "17 years", 0)]), [
+        CH(s[0] + .1, ou - .3, "She stayed in England, often at court", y=BOT), CH(ou, di - .3, "She outlived Henry, and all his other wives", y=BOT)])]
+    sh.append((s[2] - .3, "paint", PB([(s[2] - .3, (.5, .30, .8), 0), (s[3] - .3, (.49, .19, .55), 4.0)]), [
+        CH(s[2] + .1, s[3] - .4, "Buried in Westminster Abbey, by order of Queen Mary", y=BOT, size=44)]))
+    sh.append((s[3] - .3, "paint", PB([(s[3] - .3, (.49, .19, .55), 0), (dur - .3, (.5, .35, .85), 4.0)]), [
+        CARD(s[3] + .1, dur + 1.0, [("A queen for six months,", "serif_semi", 84, CREAM, 0), ("a friend of the family", "serif_semi", 84, CREAM, 8), ("for seventeen years", "serif_semi", 84, CREAM, 8)])]))
+    return sh
+
+
+def plan9(c, dur):
+    """Ending: the distortion, the question, the comment prompt; the last two lines are the end screen."""
+    s = [c(f"S9.{i}") for i in range(1, 9)]
+    sh = [(0, "paint", PB([(0, (.49, .19, .6), 0), (s[1], (.5, .40, .9), 4.0)]), [
+        CH(s[0] + .2, s[1] - .4, "Treated as evidence of a deception", serif=True, size=60)])]
+    sh.append((s[1] - .3, "paint", PB([(s[1] - .3, (.5, .40, .9), 0), (s[2], (.49, .19, .55), 4.0)]), [
+        CH(s[1] + .2, c("S9.2", "And we cannot") - .3, "The records do not prove that Holbein lied"), CH(c("S9.2", "And we cannot"), s[2] - .4, "And we cannot be sure this was the painting Henry saw", size=44)]))
+    sh.append((s[2] - .3, "paint", PB([(s[2] - .3, (.49, .19, .55), 0), (s[4], (.5, .35, .8), 5.0)]), [
+        CARD(s[2] + .1, s[3] - .3, [("PERHAPS THE GREATEST DISTORTION", "sans_bold", 34, WARM, 0), ("was never in Holbein’s portrait", "serif_semi", 84, CREAM, 26)]),
+        CARD(s[3] + .1, s[4] - .3, [("PERHAPS IT WAS", "sans_bold", 34, WARM, 0), ("in the story told about it afterward", "serif_semi", 84, CREAM, 26)])]))
+    sh.append((s[4] - .3, "paint", PB([(s[4] - .3, (.5, .35, .8), 0), (c("S9.5", "Not as the woman"), (.49, .19, .5), 2.5), (s[5], (.49, .19, .45), 4.0)]), [
+        CH(s[4] + .1, c("S9.5", "Not as the woman") - .3, "Look at Anne again", serif=True, size=66), CH(c("S9.5", "Not as the woman"), c("S9.5", "but as a woman") - .3, "Not as the woman who fooled a king"),
+        CH(c("S9.5", "but as a woman"), s[5] - .4, "But as a woman judged after his rejection")]))
+    sh.append((s[5] - .3, "paint", PB([(s[5] - .3, (.49, .19, .45), 0), (dur - .3, (.5, .30, .9), 5.0)]), [
+        CARD(s[5] + .1, c("S9.6", "Tell us") - .2, [("THE QUESTION", "sans_bold", 36, WARM, 0), ("Did Holbein deceive Henry,", "serif_semi", 84, CREAM, 26), ("or has history been unfair to Anne?", "serif_semi", 84, CREAM, 8)]),
+        CH(c("S9.6", "Tell us"), dur + 1.0, "Tell us what you think in the comments", serif=True, size=56)]))
+    return sh

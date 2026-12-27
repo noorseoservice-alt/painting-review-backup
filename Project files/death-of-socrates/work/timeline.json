@@ -1,0 +1,212 @@
+[
+ {
+  "id": "ch1",
+  "kind": "chapter",
+  "ch": 1,
+  "start": 0.0,
+  "dur": 41.06666666666667,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/01-the-man-at-the-end-of-the-bed.wav",
+  "voice_at": 0.3,
+  "est": false,
+  "f0": 0,
+  "n": 1232
+ },
+ {
+  "id": "card2",
+  "kind": "card",
+  "ch": 2,
+  "start": 41.06666666666667,
+  "dur": 3.0,
+  "f0": 1232,
+  "n": 90
+ },
+ {
+  "id": "ch2",
+  "kind": "chapter",
+  "ch": 2,
+  "start": 44.06666666666667,
+  "dur": 56.86666666666667,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/02-the-hand-and-the-cup.wav",
+  "voice_at": 44.36666666666667,
+  "est": false,
+  "f0": 1322,
+  "n": 1706
+ },
+ {
+  "id": "card3",
+  "kind": "card",
+  "ch": 3,
+  "start": 100.93333333333334,
+  "dur": 3.0,
+  "f0": 3028,
+  "n": 90
+ },
+ {
+  "id": "ch3",
+  "kind": "chapter",
+  "ch": 3,
+  "start": 103.93333333333334,
+  "dur": 30.533333333333335,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/03-the-man-in-red.wav",
+  "voice_at": 104.23333333333333,
+  "est": false,
+  "f0": 3118,
+  "n": 916
+ },
+ {
+  "id": "card4",
+  "kind": "card",
+  "ch": 4,
+  "start": 134.46666666666667,
+  "dur": 3.0,
+  "f0": 4034,
+  "n": 90
+ },
+ {
+  "id": "ch4",
+  "kind": "chapter",
+  "ch": 4,
+  "start": 137.46666666666667,
+  "dur": 35.2,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/04-the-ankle.wav",
+  "voice_at": 137.76666666666668,
+  "est": false,
+  "f0": 4124,
+  "n": 1056
+ },
+ {
+  "id": "card5",
+  "kind": "card",
+  "ch": 5,
+  "start": 172.66666666666669,
+  "dur": 3.0,
+  "f0": 5180,
+  "n": 90
+ },
+ {
+  "id": "ch5",
+  "kind": "chapter",
+  "ch": 5,
+  "start": 175.66666666666669,
+  "dur": 51.233333333333334,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/05-the-lyre.wav",
+  "voice_at": 175.9666666666667,
+  "est": false,
+  "f0": 5270,
+  "n": 1537
+ },
+ {
+  "id": "card6",
+  "kind": "card",
+  "ch": 6,
+  "start": 226.90000000000003,
+  "dur": 3.0,
+  "f0": 6807,
+  "n": 90
+ },
+ {
+  "id": "ch6",
+  "kind": "chapter",
+  "ch": 6,
+  "start": 229.90000000000003,
+  "dur": 50.666666666666664,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/06-the-friend-and-the-owl.wav",
+  "voice_at": 230.20000000000005,
+  "est": false,
+  "f0": 6897,
+  "n": 1520
+ },
+ {
+  "id": "card7",
+  "kind": "card",
+  "ch": 7,
+  "start": 280.5666666666667,
+  "dur": 3.0,
+  "f0": 8417,
+  "n": 90
+ },
+ {
+  "id": "ch7",
+  "kind": "chapter",
+  "ch": 7,
+  "start": 283.5666666666667,
+  "dur": 78.36666666666666,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/07-the-people-on-the-stairs.wav",
+  "voice_at": 283.86666666666673,
+  "est": false,
+  "f0": 8507,
+  "n": 2351
+ },
+ {
+  "id": "card8",
+  "kind": "card",
+  "ch": 8,
+  "start": 361.9333333333334,
+  "dur": 3.0,
+  "f0": 10858,
+  "n": 90
+ },
+ {
+  "id": "ch8",
+  "kind": "chapter",
+  "ch": 8,
+  "start": 364.9333333333334,
+  "dur": 100.56666666666666,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/08-the-man-who-wasn-t-there.wav",
+  "voice_at": 365.2333333333334,
+  "est": false,
+  "f0": 10948,
+  "n": 3017
+ },
+ {
+  "id": "card9",
+  "kind": "card",
+  "ch": 9,
+  "start": 465.50000000000006,
+  "dur": 3.0,
+  "f0": 13965,
+  "n": 90
+ },
+ {
+  "id": "ch9",
+  "kind": "chapter",
+  "ch": 9,
+  "start": 468.50000000000006,
+  "dur": 72.2,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/09-two-letters.wav",
+  "voice_at": 468.80000000000007,
+  "est": false,
+  "f0": 14055,
+  "n": 2166
+ },
+ {
+  "id": "card10",
+  "kind": "card",
+  "ch": 10,
+  "start": 540.7,
+  "dur": 3.0,
+  "f0": 16221,
+  "n": 90
+ },
+ {
+  "id": "ch10",
+  "kind": "chapter",
+  "ch": 10,
+  "start": 543.7,
+  "dur": 16.666666666666668,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/death-of-socrates/voiceover/audio/10-the-question.wav",
+  "voice_at": 544.0,
+  "est": false,
+  "f0": 16311,
+  "n": 500
+ },
+ {
+  "id": "end",
+  "kind": "end",
+  "start": 560.3666666666667,
+  "dur": 20.0,
+  "ch7": 16.666666666666668,
+  "f0": 16811,
+  "n": 600
+ }
+]

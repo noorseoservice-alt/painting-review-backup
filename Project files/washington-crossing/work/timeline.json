@@ -1,0 +1,168 @@
+[
+ {
+  "id": "p0",
+  "kind": "p0",
+  "start": 0.0,
+  "dur": 66.25,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/00-cold-open.wav",
+  "voice_at": 0.0,
+  "f0": 0,
+  "n": 1988
+ },
+ {
+  "id": "card1",
+  "kind": "card",
+  "ch": 1,
+  "start": 66.25,
+  "dur": 4.0,
+  "f0": 1988,
+  "n": 120
+ },
+ {
+  "id": "ch1",
+  "kind": "chapter",
+  "ch": 1,
+  "start": 70.25,
+  "dur": 88.26666666666667,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/01-the-times-that-try-men-s-souls.wav",
+  "voice_at": 70.75,
+  "est": false,
+  "f0": 2108,
+  "n": 2648
+ },
+ {
+  "id": "card2",
+  "kind": "card",
+  "ch": 2,
+  "start": 158.51666666666665,
+  "dur": 4.0,
+  "f0": 4756,
+  "n": 120
+ },
+ {
+  "id": "ch2",
+  "kind": "chapter",
+  "ch": 2,
+  "start": 162.51666666666665,
+  "dur": 126.5,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/02-crossing-in-the-dark.wav",
+  "voice_at": 163.01666666666665,
+  "est": false,
+  "f0": 4876,
+  "n": 3795
+ },
+ {
+  "id": "card3",
+  "kind": "card",
+  "ch": 3,
+  "start": 289.01666666666665,
+  "dur": 4.0,
+  "f0": 8670,
+  "n": 120
+ },
+ {
+  "id": "ch3",
+  "kind": "chapter",
+  "ch": 3,
+  "start": 293.01666666666665,
+  "dur": 95.0,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/03-a-painter-between-two-countries.wav",
+  "voice_at": 293.51666666666665,
+  "est": false,
+  "f0": 8790,
+  "n": 2850
+ },
+ {
+  "id": "card4",
+  "kind": "card",
+  "ch": 4,
+  "start": 388.01666666666665,
+  "dur": 4.0,
+  "f0": 11640,
+  "n": 120
+ },
+ {
+  "id": "ch4",
+  "kind": "chapter",
+  "ch": 4,
+  "start": 392.01666666666665,
+  "dur": 90.73333333333333,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/04-the-painting-that-was-painted-twice.wav",
+  "voice_at": 392.51666666666665,
+  "est": false,
+  "f0": 11760,
+  "n": 2722
+ },
+ {
+  "id": "card5",
+  "kind": "card",
+  "ch": 5,
+  "start": 482.75,
+  "dur": 4.0,
+  "f0": 14482,
+  "n": 120
+ },
+ {
+  "id": "ch5",
+  "kind": "chapter",
+  "ch": 5,
+  "start": 486.75,
+  "dur": 90.2,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/05-what-the-painting-gets-wrong.wav",
+  "voice_at": 487.25,
+  "est": false,
+  "f0": 14602,
+  "n": 2706
+ },
+ {
+  "id": "card6",
+  "kind": "card",
+  "ch": 6,
+  "start": 576.95,
+  "dur": 4.0,
+  "f0": 17308,
+  "n": 120
+ },
+ {
+  "id": "ch6",
+  "kind": "chapter",
+  "ch": 6,
+  "start": 580.95,
+  "dur": 73.33333333333333,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/06-who-is-in-the-boat.wav",
+  "voice_at": 581.45,
+  "est": false,
+  "f0": 17428,
+  "n": 2200
+ },
+ {
+  "id": "card7",
+  "kind": "card",
+  "ch": 7,
+  "start": 654.2833333333334,
+  "dur": 4.0,
+  "f0": 19629,
+  "n": 120
+ },
+ {
+  "id": "ch7",
+  "kind": "chapter",
+  "ch": 7,
+  "start": 658.2833333333334,
+  "dur": 83.9,
+  "voice": "/Volumes/Noor SSD/01 Clients/Painting Review/Project files/washington-crossing/voiceover/audio/07-still-crossing.wav",
+  "voice_at": 658.7833333333334,
+  "est": false,
+  "f0": 19749,
+  "n": 2517
+ },
+ {
+  "id": "end",
+  "kind": "end",
+  "start": 742.1833333333334,
+  "dur": 20.0,
+  "ch7": 83.9,
+  "f0": 22266,
+  "n": 600
+ }
+]

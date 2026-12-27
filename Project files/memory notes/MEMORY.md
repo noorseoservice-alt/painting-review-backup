@@ -1,0 +1,23 @@
+- [Painting Review rulebook](painting-review-rulebook.md) — READ FIRST for any video work: ~/Downloads/Painting Review/Painting Review - Rulebook.md; add new rules there
+- [Painting Review channel](painting-review-channel.md): user's YouTube channel, branding, Speechelo (US voice from The Slave Ship on), music and image sources
+- [Video quality and BGM checks](video-quality-and-bgm-checks.md): music dropped out after 14 min in video 1; check the music bus across the whole length, render at max quality
+- [Deliver videos to Downloads/Painting Review](deliver-videos-to-downloads.md) — one subfolder per video ("<Painting> - Painting Review") holding the mp4 and upload doc
+- [On-screen text style](on-screen-text-style.md) — no name + orange line captions; circle the object, zoom, small side note
+- [Sample clip before render](sample-clip-before-render.md) — 360p sample first, wait for OK, keep token use low
+- [Upload schedule](upload-schedule.md) — Tulp public Dec 3, Judith Dec 8, Slave Ship Dec 11, 2026
+- [Explain pros and cons](feedback-explain-pros-cons.md) — give good and bad sides of each option before recommending
+- [Grow the channel mandate](feedback-grow-the-channel.md) — do whatever grows the channel; act proactively, still ask before publishing
+- [Video length](video-length.md) — no fixed length since 2026-12-23; set per topic from competitor data (rulebook 3.6)
+- [Four-stage workflow](four-stage-workflow.md) — one new session per stage since 2026-12-23; rulebook 1.9, HANDOVER.md per video
+- [Timestamp check before render](feedback-timestamp-check-before-render.md) — list every shot vs narration, fix errors, then final render
+- [Motion, SFX and mood music](feedback-motion-sound-music.md) — always moving, no long still cards, animated explanations, scene SFX, BGM changes with mood; Apple-style springs + frosted glass from Washington on
+- [Universal style](painting-review-universal-style.md) — Washington Crossing video style is the standard for every Painting Review video (rulebook section 0)
+- [Voice: Qwen woman + man](painting-review-voice.md): two-voice dialogue made on this Mac, accepted 2026-12-25; replaces marin alone
+- [Next video: Lady Jane Grey](next-video-lady-jane-grey.md) — chosen 2026-12-12; research done, length pick pending
+- [YouTube policy check](feedback-youtube-policy-check.md) — rulebook section 17; check official pages before each upload doc and monthly
+- [Topic research methods](feedback-topic-research-methods.md) — 7-step topic research (autocomplete, outliers, comments, Trends, keyword tools); rulebook 2.5
+- [Next videos queue 2026-12-17](next-videos-queue-2026-12-17.md) — Anne of Cleves first, then Death of Socrates, then Third of May
+- [One video a week](long-weekly-videos-2026-12-22.md) — start Monday, publish Friday; its length part is out of date, see Video length
+- [Final render 1080p](final-render-1080p.md) — from the video after Princes in the Tower; replaces 1440p
+- [Thumbnail and title style](thumbnail-title-style.md) — close crop, 0-3 words, no badge, no "| name" suffix; test since 2026-12-25 (rulebook 13.5)
+- [New video guideline](new-video-guideline.md) — 2026-12-25: 7-9 min, detail by detail, statement titles; READ before stage 1 (rulebook 0.3)

@@ -1,0 +1,25 @@
+01-the-man-at-the-end-of-the-bed: 39.8s, 143 wpm, match 1.000, last word ends 39.56
+02-the-hand-and-the-cup: 55.9s, 140 wpm, match 0.985, last word ends 55.74
+   script [three ninety nine] heard [399]
+03-the-man-in-red: 29.7s, 144 wpm, match 1.000, last word ends 29.5
+04-the-ankle: 34.3s, 152 wpm, match 1.000, last word ends 34.06
+05-the-lyre: 50.3s, 148 wpm, match 0.976, last word ends 50.06
+   script [lyre] heard [liar]
+   script [hes] heard [he]
+   script [lyre] heard [liar]
+06-the-friend-and-the-owl: 49.1s, 149 wpm, match 0.975, last word ends 48.96
+   script [cry toe] heard [kryto]
+   script [cry toe] heard [kryto]
+07-the-people-on-the-stairs: 77.5s, 140 wpm, match 1.000, last word ends 77.16
+08-the-man-who-wasn-t-there: 99.3s, 144 wpm, match 0.994, last word ends 99.04
+   script [theres] heard [there is]
+09-two-letters: 71.3s, 139 wpm, match 0.972, last word ends 70.86
+   script [trudaine] heard [trudane]
+   script [twenty sixth] heard [26th]
+   script [seventeen ninety four] heard [1794]
+10-the-question: 20.1s, 161 wpm, match 0.972, last word ends 19.98
+   script [cry toe] heard [kryto]
+TOTAL 8.79 minWhole run first, then chapters 1, 6, 8, 10 redone with slower lines (their results replace the ones above):
+10-the-question: 20.4s, 159 wpm, match 0.972, last word ends 20.26
+   script [cry toe] heard [kryto]
+TOTAL 0.34 min
